@@ -59,7 +59,7 @@ The following pillars serve as the foundational principles that guide all aspect
 - Support institution-specific branding and customization
 - Facilitate analytics that align with institutional assessment needs
 - Comply with institutional data policies and regulations
-- Enable integration with Learning Management Systems
+- [Enable integration with Learning Management Systems](Integration-Documentation)
 - Provide deployment options that work with various IT policies
 
 ## 8. Continuous Improvement Through User Feedback

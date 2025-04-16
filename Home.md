@@ -11,6 +11,7 @@ VIDA (Virtual Instructional Design Assistant) is an initiative aimed at creating
 - [User Journeys and Stories](UserJourneys-Stories)
 - [Application Guides](Application-Guides)
 - [Design Guidelines/Pillars](Design-Guidelines)
+- [VIDA Agents](VIDA-Project-Agents)
 - [FAQ - Frequently Asked Questions](FAQ)
 
 

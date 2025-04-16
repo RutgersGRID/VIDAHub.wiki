@@ -1,0 +1,84 @@
+# VIDA Project Agents
+
+This page provides an overview of the various AI-powered agents being developed as part of the VIDA (Virtual Instructional Design Assistant) project. Each agent addresses specific instructional design needs and is developed within its own repository.
+
+## Current Agents
+
+### Voice Agent
+- **Repository**: [Voice Agent Repository](https://github.com/vida-project/voice-agent)
+- **Description**: The Voice Agent provides speech-to-text and text-to-speech capabilities for educators, enabling more accessible content creation and consumption. It can be integrated into various VIDA tools to add voice interaction capabilities.
+- **Key Features**:
+  - Audio transcription for lecture recordings
+  - Text-to-speech for creating accessible audio versions of text content
+  - Voice command interface for hands-free operation of VIDA tools
+  - Pronunciation guidance for language learning applications
+- **Status**: Under development - Phase 1
+- **Integration Points**: Can be integrated with Syllabus Creator, Alt Tag Generator, and other VIDA tools
+- **Technical Stack**: Python, Hugging Face speech models, Streamlit for interface
+- **Lead Developer**: [Developer Name]
+
+## Planned Agents
+
+### Alt Tag Generator Agent
+- **Repository**: [Coming Soon]
+- **Description**: An agent focused on generating appropriate alternative text descriptions for images to improve content accessibility.
+- **Status**: Planned - Phase 1
+
+### Syllabus Creator Agent
+- **Repository**: [Coming Soon]
+- **Description**: An agent designed to help faculty create comprehensive, well-structured course syllabi with minimal effort.
+- **Status**: Planned - Phase 1
+
+### Educational Game Creator Agent
+- **Repository**: [Coming Soon]
+- **Description**: An agent that enables educators to design engaging educational games aligned with learning objectives.
+- **Status**: Planned - Phase 2
+
+### Character Creator Agent
+- **Repository**: [Coming Soon]
+- **Description**: An agent for generating engaging characters for educational narratives and scenarios.
+- **Status**: Planned - Phase 2
+
+## Agent Development Roadmap
+
+### Phase 1 (Months 1-4)
+- Voice Agent - Initial Development
+- Alt Tag Generator Agent - Initial Development
+- Syllabus Creator Agent - Planning
+
+### Phase 2 (Months 5-8)
+- Voice Agent - Enhanced Features
+- Alt Tag Generator Agent - Enhanced Features
+- Syllabus Creator Agent - Initial Development
+- Educational Game Creator Agent - Initial Development
+- Character Creator Agent - Planning
+
+### Phase 3 (Months 9-12+)
+- All agents - Advanced features and integration
+- User-created agent specification platform
+
+## Contributing to Agent Development
+
+If you're interested in contributing to any of these agents, please follow these steps:
+
+1. Check the specific agent's repository for open issues
+2. Review the [Contributing Guidelines](Contributing-Guidelines)
+3. Set up your development environment following the [Getting Started Guide](Getting-Started)
+4. Pick an issue to work on or propose a new feature
+5. Submit a pull request following our workflow process
+
+## Agent Integration Framework
+
+All VIDA agents follow a common integration framework to ensure they can work together seamlessly. This includes:
+
+- Standardized API endpoints
+- Common authentication mechanisms
+- Consistent data exchange formats
+- Shared UI components and patterns
+- Unified deployment infrastructure
+
+For more details on the technical implementation of our agent integration framework, see the [Technical Architecture](Project-Architecture) documentation.
+
+---
+
+*Last updated: [Date]*

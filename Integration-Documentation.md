@@ -2,6 +2,8 @@
 
 ## Canvas LMS Integration
 
+<img width="1241" alt="Image" src="https://github.com/user-attachments/assets/270c98ee-ef16-4644-9962-c2ebeac08ab0" />
+
 ### LTI (Learning Tools Interoperability) Integration
 1. Register your application as an LTI 1.3 tool in Canvas
 2. Implement the LTI launch flow in your application

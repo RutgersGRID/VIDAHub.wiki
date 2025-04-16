@@ -2,6 +2,8 @@
 
 VIDA (Virtual Instructional Design Assistant) is an initiative aimed at creating AI-powered tools to support educators in their various pedagogical needs. This wiki serves as the central knowledge repository for all aspects of the project.
 
+https://github.com/user-attachments/assets/284e9728-9a34-4ecc-b903-2f8c26162aa3
+
 ## Quick Navigation
 - [Getting Started](Getting-Started)
 - [Project Architecture](Project-Architecture)

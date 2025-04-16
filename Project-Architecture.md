@@ -1,7 +1,7 @@
 # VIDA Project Architecture
 
 ## System Architecture Diagram
-<img width="1248" alt="Image" src="https://github.com/user-attachments/assets/eb8beee7-e5dd-48e3-baba-6b3e5a5a960c" />
+<img width="1245" alt="Image" src="https://github.com/user-attachments/assets/6bccc1ab-2f31-4c9d-a73c-5216449551cf" />
 
 ## Key Components
 

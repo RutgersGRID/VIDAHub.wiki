@@ -5,7 +5,7 @@ This page provides an overview of the various AI-powered agents being developed 
 ## Current Agents
 
 ### Voice Agent
-- **Repository**: [Voice Agent Repository](https://github.com/vida-project/voice-agent)
+- **Repository**: [Voice Agent Repository](https://github.com/RutgersGRID/vida-assistant/)
 - **Description**: The Voice Agent provides speech-to-text and text-to-speech capabilities for educators, enabling more accessible content creation and consumption. It can be integrated into various VIDA tools to add voice interaction capabilities.
 - **Key Features**:
   - Audio transcription for lecture recordings

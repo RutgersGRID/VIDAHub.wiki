@@ -69,6 +69,21 @@ This page provides an overview of the various AI-powered agents being developed 
 - **Description**: An agent that analyzes educational videos to create concise summaries, chapter markers, and key point extraction, making video content more accessible and easier to navigate.
 - **Status**: Planned - Phase 2
 
+### Definition Match Game Agent
+- **Repository**: [Coming Soon]
+- **Description**: An agent that generates memory match games using terms and their definitions, creating interactive learning activities that help students reinforce vocabulary and concept comprehension through engaging gameplay.
+- **Status**: Planned - Phase 2
+
+### Learning Objectives Agent
+- **Repository**: [Coming Soon]
+- **Description**: An agent that helps educators create, align, and manage learning objectives for their courses, ensuring proper alignment with curriculum standards and providing suggestions for assessment methods.
+- **Status**: Planned - Phase 2
+
+### GRID Visual Novel Engine Agent
+- **Repository**: [Coming Soon]
+- **Description**: An agent that assists educators in creating educational visual novels and interactive narratives using a spreadsheet-based approach, generating game dialog, story branches, character interactions, and exporting to a playable format.
+- **Status**: Planned - Phase 2
+
 ## Agent Development Roadmap
 
 ### Phase 1 (Months 1-4)
@@ -88,12 +103,18 @@ This page provides an overview of the various AI-powered agents being developed 
 - Speech-to-Text Agent - Initial Development
 - Vision to Alt Tags Agent - Planning
 - Video Summarization Agent - Planning
+- Definition Match Game Agent - Planning
+- Learning Objectives Agent - Planning
+- GRID Visual Novel Engine Agent - Planning
 
 ### Phase 3 (Months 9-12+)
 - All agents - Advanced features and integration
 - RAG Pattern Agent - Initial Development
 - Vision to Alt Tags Agent - Initial Development
 - Video Summarization Agent - Initial Development
+- Definition Match Game Agent - Initial Development
+- Learning Objectives Agent - Initial Development
+- GRID Visual Novel Engine Agent - Initial Development
 - User-created agent specification platform
 
 ## Contributing to Agent Development

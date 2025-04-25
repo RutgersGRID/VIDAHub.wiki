@@ -39,6 +39,25 @@ This page provides an overview of the various AI-powered agents being developed 
 - **Description**: An agent for generating engaging characters for educational narratives and scenarios.
 - **Status**: Planned - Phase 2
 
+### Chatbot Pattern Agent
+- **Repository**: [Coming Soon]
+- **Description**: A reusable pattern for creating educational chatbots that can be customized for different instructional contexts, providing conversational support for students.
+- **Status**: Planned - Phase 2
+
+### RAG Pattern Agent
+- **Repository**: [Coming Soon]
+- **Description**: An agent implementing Retrieval-Augmented Generation (RAG) for context-aware information retrieval and response generation based on educational content repositories.
+- **Status**: Planned - Phase 2
+
+### Text-to-Speech Agent
+- **Repository**: [Coming Soon] 
+- **Description**: An agent that converts written text to natural-sounding speech, enhancing accessibility and creating audio versions of educational content.
+- **Status**: Planned - Phase 2
+
+### Speech-to-Text Agent
+- **Repository**: [Coming Soon]
+- **Description**: An agent that accurately transcribes spoken language to text, enabling voice-based input and content creation for educators.
+- **Status**: Planned - Phase 2
 ## Agent Development Roadmap
 
 ### Phase 1 (Months 1-4)
@@ -81,4 +100,4 @@ For more details on the technical implementation of our agent integration framew
 
 ---
 
-*Last updated: [Date]*
+*Last updated: 4/25/2025*

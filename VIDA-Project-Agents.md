@@ -5,7 +5,7 @@ This page provides an overview of the various AI-powered agents being developed 
 ## Current Agents
 
 ### Voice Agent
-- **Repository**: [Voice Agent Repository](https://github.com/RutgersGRID/vida-assistant/)
+- **Repository**: [Voice Agent Repository](https://github.com/vida-project/voice-agent)
 - **Description**: The Voice Agent provides speech-to-text and text-to-speech capabilities for educators, enabling more accessible content creation and consumption. It can be integrated into various VIDA tools to add voice interaction capabilities.
 - **Key Features**:
   - Audio transcription for lecture recordings
@@ -58,6 +58,17 @@ This page provides an overview of the various AI-powered agents being developed 
 - **Repository**: [Coming Soon]
 - **Description**: An agent that accurately transcribes spoken language to text, enabling voice-based input and content creation for educators.
 - **Status**: Planned - Phase 2
+
+### Vision to Alt Tags Agent
+- **Repository**: [Coming Soon]
+- **Description**: An agent that uses computer vision models to analyze images and automatically generate appropriate alternative text descriptions, improving accessibility and saving time for educators.
+- **Status**: Planned - Phase 2
+
+### Video Summarization Agent
+- **Repository**: [Coming Soon]
+- **Description**: An agent that analyzes educational videos to create concise summaries, chapter markers, and key point extraction, making video content more accessible and easier to navigate.
+- **Status**: Planned - Phase 2
+
 ## Agent Development Roadmap
 
 ### Phase 1 (Months 1-4)
@@ -71,9 +82,18 @@ This page provides an overview of the various AI-powered agents being developed 
 - Syllabus Creator Agent - Initial Development
 - Educational Game Creator Agent - Initial Development
 - Character Creator Agent - Planning
+- Chatbot Pattern Agent - Initial Development
+- RAG Pattern Agent - Planning
+- Text-to-Speech Agent - Initial Development
+- Speech-to-Text Agent - Initial Development
+- Vision to Alt Tags Agent - Planning
+- Video Summarization Agent - Planning
 
 ### Phase 3 (Months 9-12+)
 - All agents - Advanced features and integration
+- RAG Pattern Agent - Initial Development
+- Vision to Alt Tags Agent - Initial Development
+- Video Summarization Agent - Initial Development
 - User-created agent specification platform
 
 ## Contributing to Agent Development
@@ -100,4 +120,4 @@ For more details on the technical implementation of our agent integration framew
 
 ---
 
-*Last updated: 4/25/2025*
+*Last updated: April 25, 2025*

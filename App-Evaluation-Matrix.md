@@ -1,5 +1,7 @@
 # VIDA Application Evaluation Matrix
 
+[See the VIDA Agent Evaluation Matrix board on monday.com](https://rudocs.monday.com/boards/9057926361/)
+
 ## Instructions
 Rate each application on how well it meets each criteria:
 - ✅ Fully Meets (2 points)

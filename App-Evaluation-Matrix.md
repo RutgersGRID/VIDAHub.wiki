@@ -9,7 +9,7 @@ Rate each application on how well it meets each criteria:
 
 ## 1. Accessibility by Design
 **Summary**: This pillar ensures all tools meet accessibility standards, specifically address accessibility challenges in educational content, and are tested with diverse users and assistive technologies. Accessibility should be a non-negotiable criterion for all tools, with automated accessibility checks implemented where possible.
-| Criteria | Tester 1 | Tester 2 | Tester 3 | Notes |
+| Criteria | [DefMatch](https://defmatchdemo.streamlit.app/) | App 2 | App 3 | Notes |
 |----------|-------|-------|-------|-------|
 | Meets WCAG 2.1 AA standards | | | | |
 | Keyboard navigation fully supported | | | | |
@@ -23,7 +23,7 @@ Rate each application on how well it meets each criteria:
 
 ## 2. Augmentation, Not Replacement
 **Summary**: This pillar positions tools as enhancing rather than replacing instructional designers and educators. It focuses on creating tools that handle routine tasks while freeing humans for higher-value creative work. It maintains a "human in the loop" philosophy, includes collaboration features, emphasizes quality improvement over cost reduction, and designs tools that supplement human expertise.
-| Criteria | Tester 1 | Tester 2 | Tester 3 | Notes |
+| Criteria | [DefMatch](https://defmatchdemo.streamlit.app/) | App 2 | App 3 | Notes |
 |----------|-------|-------|-------|-------|
 | Positions tool as enhancing rather than replacing human expertise | | | | |
 | Maintains "human in the loop" philosophy | | | | |
@@ -35,7 +35,7 @@ Rate each application on how well it meets each criteria:
 
 ## 3. Rapid Tool Development Framework
 **Summary**: This pillar establishes standardized templates and workflows for quick tool creation, creates modular components that can be reused across different tools, designs natural language interfaces for tool specification, provides clear documentation and examples, implements CI/CD pipelines for streamlined deployment, and creates a repository of reusable UI components and design patterns.
-| Criteria | Tester 1 | Tester 2 | Tester 3 | Notes |
+| Criteria | [DefMatch](https://defmatchdemo.streamlit.app/) | App 2 | App 3 | Notes |
 |----------|-------|-------|-------|-------|
 | Uses standardized templates | | | | |
 | Employs modular, reusable components | | | | |
@@ -47,7 +47,7 @@ Rate each application on how well it meets each criteria:
 
 ## 4. Educational Pedagogy Integration
 **Summary**: This pillar ensures tools align with established learning science principles and promote active learning, engagement, and accessibility. It supports diverse teaching and learning styles, facilitates assessment and feedback mechanisms, incorporates Universal Design for Learning (UDL) principles, enables mapping of content to learning objectives, and supports various educational contexts (higher ed, K-12, corporate training).
-| Criteria | Tester 1 | Tester 2 | Tester 3 | Notes |
+| Criteria | [DefMatch](https://defmatchdemo.streamlit.app/) | App 2 | App 3 | Notes |
 |----------|-------|-------|-------|-------|
 | Aligns with established learning science principles | | | | |
 | Promotes active learning and engagement | | | | |
@@ -60,7 +60,7 @@ Rate each application on how well it meets each criteria:
 
 ## 5. Faculty Empowerment & Agency
 **Summary**: This pillar designs intuitive interfaces requiring minimal technical expertise while providing granular control over AI-generated outputs. It enables customization to match specific teaching contexts and disciplines, creates clear documentation, respects faculty expertise and pedagogical autonomy, provides multiple pathways for faculty with different comfort levels with technology, and allows faculty to contribute to tool improvement.
-| Criteria | Tester 1 | Tester 2 | Tester 3 | Notes |
+| Criteria | [DefMatch](https://defmatchdemo.streamlit.app/) | App 2 | App 3 | Notes |
 |----------|-------|-------|-------|-------|
 | Provides intuitive interface requiring minimal technical expertise | | | | |
 | Offers granular control over AI-generated outputs | | | | |
@@ -73,7 +73,7 @@ Rate each application on how well it meets each criteria:
 
 ## 6. Ethical AI Implementation
 **Summary**: This pillar ensures transparency about AI involvement in content creation, addresses bias in AI-generated content and recommendations, protects user privacy and data security, provides options for faculty to review and modify AI suggestions, establishes clear guidelines for appropriate use cases, implements content filtering for problematic outputs, and creates governance structures for ethical oversight.
-| Criteria | Tester 1 | Tester 2 | Tester 3 | Notes |
+| Criteria | [DefMatch](https://defmatchdemo.streamlit.app/) | App 2 | App 3 | Notes |
 |----------|-------|-------|-------|-------|
 | Transparent about AI involvement in content creation | | | | |
 | Addresses bias in AI-generated content | | | | |
@@ -85,7 +85,7 @@ Rate each application on how well it meets each criteria:
 
 ## 7. Institutional Integration
 **Summary**: This pillar designs tools to work within existing educational technology ecosystems, creates flexible authentication and authorization systems, supports institution-specific branding and customization, facilitates analytics that align with institutional assessment needs, complies with institutional data policies and regulations, enables integration with Learning Management Systems, and provides deployment options that work with various IT policies.
-| Criteria | Tester 1 | Tester 2 | Tester 3 | Notes |
+| Criteria | [DefMatch](https://defmatchdemo.streamlit.app/) | App 2 | App 3 | Notes |
 |----------|-------|-------|-------|-------|
 | Works within existing educational technology ecosystems | | | | |
 | Supports flexible authentication | | | | |
@@ -98,7 +98,7 @@ Rate each application on how well it meets each criteria:
 
 ## 8. Continuous Improvement Through User Feedback
 **Summary**: This pillar implements robust feedback mechanisms in every tool, creates clear pathways for feature requests and bug reporting, establishes analytics to identify usage patterns and pain points, maintains regular communication with the user community, conducts usability testing throughout development, prioritizes improvements based on user impact, and closes the feedback loop by communicating changes made in response to feedback.
-| Criteria | Tester 1 | Tester 2 | Tester 3 | Notes |
+| Criteria | [DefMatch](https://defmatchdemo.streamlit.app/) | App 2 | App 3 | Notes |
 |----------|-------|-------|-------|-------|
 | Includes robust feedback mechanisms | | | | |
 | Provides clear pathways for feature requests | | | | |
@@ -110,7 +110,7 @@ Rate each application on how well it meets each criteria:
 
 ## 9. Scalable and Sustainable Infrastructure
 **Summary**: This pillar designs for growth in both users and functionality, considers resource usage and optimization, creates clear maintenance documentation and procedures, establishes support systems that can scale with adoption, implements monitoring and alerting for system health, designs with cost efficiency in mind, and plans for long-term sustainability beyond initial development.
-| Criteria | App 1 | App 2 | App 3 | Notes |
+| Criteria | [DefMatch](https://defmatchdemo.streamlit.app/) | App 2 | App 3 | Notes |
 |----------|-------|-------|-------|-------|
 | Designed for growth in users and functionality | | | | |
 | Optimized for resource efficiency | | | | |
@@ -122,7 +122,7 @@ Rate each application on how well it meets each criteria:
 
 ## 10. Knowledge Sharing and Community Building
 **Summary**: This pillar facilitates sharing of best practices among users, creates opportunities for collaborative tool development, documents case studies and success stories, builds mechanisms for peer support and mentoring, hosts regular community events and webinars, recognizes and celebrates community contributions, and fosters a diverse and inclusive community of practice.
-| Criteria | App 1 | App 2 | App 3 | Notes |
+| Criteria | [DefMatch](https://defmatchdemo.streamlit.app/) | App 2 | App 3 | Notes |
 |----------|-------|-------|-------|-------|
 | Facilitates sharing of best practices | | | | |
 | Supports collaborative development | | | | |
@@ -133,7 +133,7 @@ Rate each application on how well it meets each criteria:
 | **Section Score** | | | | |
 
 ## Overall Scores
-| Pillar | App 1 | App 2 | App 3 |
+| Pillar | [DefMatch](https://defmatchdemo.streamlit.app/) | App 2 | App 3 |
 |--------|-------|-------|-------|
 | 1. Accessibility by Design | | | |
 | 2. Augmentation, Not Replacement | | | |

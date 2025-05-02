@@ -74,14 +74,6 @@ Phase 3 will empower end users to create their own tools through an intuitive in
 | Sprint 11 | Sep 1-12 | Phase 3 | Marketplace Development | 📅 Planned |
 | Sprint 12 | Sep 15-26 | Phase 3 | Advanced Integrations | 📅 Planned |
 
-## Key Project Resources
-
-- [Project Design Document](Project-Design-Document)
-- [User Stories by Implementation Phase](User-Stories)
-- [Development Environment Setup](Dev-Environment-Setup)
-- [GitHub Workflow Process](GitHub-Workflow)
-- [Project Guiding Pillars](Project-Guiding-Pillars)
-- [Deployment Architecture](Deployment-Architecture)
 
 ---
 

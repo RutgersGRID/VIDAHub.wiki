@@ -41,7 +41,7 @@
 - **Claude.ai:** Advanced language processing capabilities
 - **Custom Model Integrations:** As needed for specific tools
 
-### [Cloud Infrastructure](url:https://github.com/RutgersGRID/VIDAHub/wiki/Proposed:-AWS-Infra-Structure-Streamlit-Docker-&-AWS-Implementation-Plan-for-VIDA)
+### [Cloud Infrastructure](https://github.com/RutgersGRID/VIDAHub/wiki/Proposed:-AWS-Infra-Structure-Streamlit-Docker-&-AWS-Implementation-Plan-for-VIDA)
 - **AWS Amazon Web Services:** Primary cloud platform
 - **Docker:** Containerization technology
 - **Nginx:** Web server and reverse proxy

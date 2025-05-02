@@ -1,6 +1,7 @@
 # VIDA Application Evaluation Matrix
 
-[See the VIDA Agent Evaluation Matrix board on monday.com](https://rudocs.monday.com/boards/9057926361/)
+- [See the VIDA Agent Evaluation Matrix board on monday.com](https://rudocs.monday.com/boards/9057926361/)
+- [VIDA App Evaluator on Claude](https://claude.ai/project/01969266-72e8-76de-8422-90ae5c239118)
 
 ## Instructions
 Rate each application on how well it meets each criteria:

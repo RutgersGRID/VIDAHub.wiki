@@ -99,7 +99,7 @@ Sprint 3 will continue Phase 1 (Infrastructure & Process Development) and focus 
 - **As a** DevOps engineer, **I want to** set up a central infrastructure repository, **so that** all deployment configurations and scripts are maintained in one place.
 
 ### Looking Ahead
-- Sprint planning meeting scheduled for May 2, 2025
+- Sprint planning meeting scheduled for May 6, 2025
 - Team to validate proposed tasks and timelines
 - Additional tasks may be added based on learnings from Sprint 2
 - Phase 1 expected to complete in Sprint 4, with transition to Phase 2 beginning in Sprint 5

@@ -5,7 +5,7 @@
 **Current Sprint:** Sprint 2 (April 21 - May 2, 2025)  
 **Overall Project Progress:** 15%  
 
-[View Latest Sprint Update →](Sprint-2025-Q2-02-Apr21-May2)
+[View Latest Sprint Update →](Sprint-1%E2%80%902-Updates-(April-7%E2%80%90May-2,-2025))
 
 ## Project Phases Overview
 
@@ -54,25 +54,25 @@ Phase 3 will empower end users to create their own tools through an intuitive in
 
 ### 2025 Q2 (April - June)
 
-| Sprint | Dates | Phase | Focus Area | Status |
-|--------|-------|-------|------------|--------|
-| [Sprint 1](Sprint-2025-Q2-01-Apr7-Apr18) | April 7-18 | Phase 1 | Project Setup & Onboarding | ✅ Completed |
-| [Sprint 2](Sprint-2025-Q2-02-Apr21-May2) | April 21 - May 2 | Phase 1 | AI Integration Pipelines | 🔄 In Progress |
-| [Sprint 3](Sprint-2025-Q2-03-May5-May16) | May 5-16 | Phase 1 | Docker & AWS Configuration | 📅 Planned |
-| [Sprint 4](Sprint-2025-Q2-04-May19-May30) | May 19-30 | Phase 1 | Initial Applications | 📅 Planned |
-| [Sprint 5](Sprint-2025-Q2-05-Jun2-Jun13) | June 2-13 | Phase 1/2 | Phase 1 Completion & Phase 2 Setup | 📅 Planned |
-| [Sprint 6](Sprint-2025-Q2-06-Jun16-Jun27) | June 16-27 | Phase 2 | Dashboard Development | 📅 Planned |
+| Sprint Report | Dates | Phase | Focus Area | Status |
+|---------------|-------|-------|------------|--------|
+| [Sprint 1](Sprint-1%E2%80%902-Updates-(April-7%E2%80%90May-2,-2025)) | April 7-18 | Phase 1 | Project Setup & Onboarding | ✅ Completed |
+| [Sprint 2](Sprint-1%E2%80%902-Updates-(April-7%E2%80%90May-2,-2025)) | April 21 - May 2 | Phase 1 | AI Integration Pipelines | 🔄 In Progress |
+| Sprint 3 | May 5-16 | Phase 1 | Docker & AWS Configuration | 📅 Planned |
+| Sprint 4 | May 19-30 | Phase 1 | Initial Applications | 📅 Planned |
+| Sprint 5 | June 2-13 | Phase 1/2 | Phase 1 Completion & Phase 2 Setup | 📅 Planned |
+| Sprint 6 | June 16-27 | Phase 2 | Dashboard Development | 📅 Planned |
 
 ### 2025 Q3 (July - September)
 
-| Sprint | Dates | Phase | Focus Area | Status |
-|--------|-------|-------|------------|--------|
-| [Sprint 7](Sprint-2025-Q3-07-Jul7-Jul18) | July 7-18 | Phase 2 | Tool Collection Expansion | 📅 Planned |
-| [Sprint 8](Sprint-2025-Q3-08-Jul21-Aug1) | July 21 - Aug 1 | Phase 2 | Resource Hub | 📅 Planned |
-| [Sprint 9](Sprint-2025-Q3-09-Aug4-Aug15) | Aug 4-15 | Phase 2/3 | Phase 2 Completion & Phase 3 Setup | 📅 Planned |
-| [Sprint 10](Sprint-2025-Q3-10-Aug18-Aug29) | Aug 18-29 | Phase 3 | End-User Tool Creation | 📅 Planned |
-| [Sprint 11](Sprint-2025-Q3-11-Sep1-Sep12) | Sep 1-12 | Phase 3 | Marketplace Development | 📅 Planned |
-| [Sprint 12](Sprint-2025-Q3-12-Sep15-Sep26) | Sep 15-26 | Phase 3 | Advanced Integrations | 📅 Planned |
+| Sprint Report | Dates | Phase | Focus Area | Status |
+|---------------|-------|-------|------------|--------|
+| Sprint 7 | July 7-18 | Phase 2 | Tool Collection Expansion | 📅 Planned |
+| Sprint 8 | July 21 - Aug 1 | Phase 2 | Resource Hub | 📅 Planned |
+| Sprint 9 | Aug 4-15 | Phase 2/3 | Phase 2 Completion & Phase 3 Setup | 📅 Planned |
+| Sprint 10 | Aug 18-29 | Phase 3 | End-User Tool Creation | 📅 Planned |
+| Sprint 11 | Sep 1-12 | Phase 3 | Marketplace Development | 📅 Planned |
+| Sprint 12 | Sep 15-26 | Phase 3 | Advanced Integrations | 📅 Planned |
 
 ## Key Project Resources
 

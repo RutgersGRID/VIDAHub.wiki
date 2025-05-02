@@ -3,8 +3,8 @@
 This guide will help new team members join the VIDA project and start contributing effectively.
 
 See: 
--[VIDA Environment Setup Guide](https://github.com/user-attachments/files/19897555/Workflow.Guide.Draft.2.pdf)
--[GRID VIDA AI Prompt Guide Draft 1.pdf](https://github.com/user-attachments/files/20017737/GRID.VIDA.AI.Prompt.Guide.Draft.1.pdf)
+- [VIDA Environment Setup Guide](https://github.com/user-attachments/files/19897555/Workflow.Guide.Draft.2.pdf)
+- [GRID VIDA AI Prompt Guide Draft 1.pdf](https://github.com/user-attachments/files/20017737/GRID.VIDA.AI.Prompt.Guide.Draft.1.pdf)
 
 ## Developer Onboarding
 

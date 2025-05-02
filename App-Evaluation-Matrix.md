@@ -1,7 +1,31 @@
 # VIDA Application Evaluation Matrix
 
 - [See the VIDA Agent Evaluation Matrix board on monday.com](https://rudocs.monday.com/boards/9057926361/)
+
+## VIDA App Evaluator
+![Image](https://github.com/user-attachments/assets/feab8bce-6319-483d-8827-48910803cdec)
 - [VIDA App Evaluator on Claude](https://claude.ai/project/01969266-72e8-76de-8422-90ae5c239118)
+Upload screenshots and give it the simple prompt "Evaluate the screenshots". The agent will give a summary.
+
+**Evaluator description:
+
+- Evaluate digital tools and applications against standardized criteria
+- Create structured evaluation matrices with ratings and recommendations
+- Analyze alignment between projects and organizational missions/strategies
+- Identify strengths and areas for improvement in digital products
+- Generate comprehensive reports with actionable next steps
+- Provide structured feedback using established evaluation frameworks
+
+**Outputs:
+
+- Detailed evaluation matrices with star ratings (1-5) across multiple criteria
+- Comprehensive analysis reports with strengths and weaknesses identified
+- Strategic alignment assessments between products and organizational goals
+- Recommendations for improvements prioritized by impact
+- Documentation of evaluation findings in standardized formats
+- Lists of non-applicable (N/A) criteria with justification
+- Action plans for addressing identified gaps
+
 
 ## Instructions
 Rate each application on how well it meets each criteria:

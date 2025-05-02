@@ -856,3 +856,52 @@ After initial implementation:
 2. **Refine Scaling**: Adjust auto-scaling based on actual usage
 3. **Cost Tracking**: Implement detailed cost allocation tagging
 4. **Performance Optimization**: Monitor and optimize performance
+
+# Streamlit Docker & AWS Implementation - User Stories
+
+## Epic 1: Docker Configuration and Containerization
+
+- **As a** developer, **I want to** have a standardized Docker template for Streamlit applications, **so that** I can consistently containerize any Streamlit app in the VIDA project.
+
+- **As a** developer, **I want to** create a multi-app Docker container architecture with Nginx, **so that** I can efficiently bundle multiple Streamlit applications into a single deployment.
+
+- **As a** DevOps engineer, **I want to** set up a central infrastructure repository, **so that** all deployment configurations and scripts are maintained in one place.
+
+## Epic 2: AWS Infrastructure Setup
+
+- **As a** cloud architect, **I want to** define AWS infrastructure using Terraform, **so that** cloud resources can be provisioned in a controlled, version-controlled manner.
+
+- **As a** system administrator, **I want to** configure auto-scaling for ECS services, **so that** resources scale based on demand and reduce costs during off-hours.
+
+- **As a** DevOps engineer, **I want to** set up a secure ECS cluster with appropriate IAM roles, **so that** the container environment follows security best practices.
+
+- **As a** system administrator, **I want to** configure a load balancer for the containerized applications, **so that** traffic is properly distributed and the system is resilient.
+
+## Epic 3: CI/CD Integration
+
+- **As a** developer, **I want to** implement an app registration system, **so that** new Streamlit applications can be easily added to the deployment pipeline.
+
+- **As a** DevOps engineer, **I want to** create GitHub Actions workflows for automated deployment, **so that** changes to applications trigger appropriate infrastructure updates.
+
+- **As a** project manager, **I want to** implement a cost analysis and reporting system, **so that** AWS expenses are tracked and optimization opportunities are identified.
+
+- **As a** developer, **I want to** update the template repository with CI/CD configuration, **so that** new applications automatically integrate with the deployment pipeline.
+
+## Epic 4: Testing and Deployment
+
+- **As a** QA engineer, **I want to** test the container architecture locally, **so that** issues can be identified before cloud deployment.
+
+- **As a** DevOps engineer, **I want to** deploy the complete solution to AWS, **so that** the infrastructure is ready for production use.
+
+- **As a** technical writer, **I want to** create comprehensive documentation for the system, **so that** team members can understand, use, and maintain the deployment infrastructure.
+
+- **As a** system administrator, **I want to** set up monitoring and alerting, **so that** issues can be quickly identified and addressed.
+
+## Epic 5: Cost Optimization
+
+- **As a** finance manager, **I want to** implement recommended cost optimization measures, **so that** cloud expenses are minimized without compromising performance.
+
+- **As a** system administrator, **I want to** implement CloudFront for static asset caching, **so that** delivery of static content is optimized for performance and cost.
+
+- **As a** DevOps engineer, **I want to** set up detailed cost allocation tagging, **so that** expenses can be tracked at a granular level.
+

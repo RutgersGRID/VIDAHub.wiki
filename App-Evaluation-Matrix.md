@@ -6,8 +6,9 @@
 ![Image](https://github.com/user-attachments/assets/feab8bce-6319-483d-8827-48910803cdec)
 - [VIDA App Evaluator on Claude](https://claude.ai/project/01969266-72e8-76de-8422-90ae5c239118)
 Upload screenshots and give it the simple prompt "Evaluate the screenshots". The agent will give a summary.
+- [Evaluation Criteria .md file for AI project knowledge](https://github.com/user-attachments/files/20018066/vida-evaluation-criteria-detailed.md)
 
-**Evaluator description:
+**Evaluator description:**
 
 - Evaluate digital tools and applications against standardized criteria
 - Create structured evaluation matrices with ratings and recommendations
@@ -16,7 +17,7 @@ Upload screenshots and give it the simple prompt "Evaluate the screenshots". The
 - Generate comprehensive reports with actionable next steps
 - Provide structured feedback using established evaluation frameworks
 
-**Outputs:
+**Outputs:**
 
 - Detailed evaluation matrices with star ratings (1-5) across multiple criteria
 - Comprehensive analysis reports with strengths and weaknesses identified

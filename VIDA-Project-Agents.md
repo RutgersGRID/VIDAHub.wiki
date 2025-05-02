@@ -70,7 +70,7 @@ This page provides an overview of the various AI-powered agents being developed 
 - **Status**: Planned - Phase 2
 
 ### Definition Match Game Agent
-- **Repository**: [Coming Soon]
+- **Repository**: [Link on Streamlink Cloud](https://defmatchdemo.streamlit.app/)
 - **Description**: An agent that generates memory match games using terms and their definitions, creating interactive learning activities that help students reinforce vocabulary and concept comprehension through engaging gameplay.
 - **Status**: Planned - Phase 2
 

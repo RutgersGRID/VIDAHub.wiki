@@ -4,7 +4,7 @@
 
 - [Play the Game on Streamlit Cloud](https://defmatchdemo.streamlit.app/)
 - [GitHub Repository](https://github.com/uoes-edtech/word-definition-memory-game)
-- [VIDA Project Evaluation](https://vida-project.edu/evaluations/word-definition-game)
+- [VIDA Project Evaluation](https://github.com/RutgersGRID/VIDAHub/wiki/VIDA-Agent-Evaluation:-Word-Definition-Memory-Game)
 
 
 ## Overview
@@ -138,6 +138,3 @@ Possible enhancements for future versions:
 - Optional: CSV editor for custom content creation
 
 
----
-
-*This wiki page describes the Word Definition Memory Game as observed from available screenshots. Some features or functionalities may differ in the actual implementation.*

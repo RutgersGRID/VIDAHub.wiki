@@ -5,6 +5,7 @@
 - [Play the Game on Streamlit Cloud](https://defmatchdemo.streamlit.app/)
 - [GitHub Repository](https://github.com/uoes-edtech/word-definition-memory-game)
 - [VIDA Project Evaluation](https://github.com/RutgersGRID/VIDAHub/wiki/VIDA-Agent-Evaluation:-Word-Definition-Memory-Game)
+- [List of Project Agents](https://github.com/RutgersGRID/VIDAHub/wiki/VIDA-Project-Agents)
 
 
 ## Overview

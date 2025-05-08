@@ -2,9 +2,25 @@
 
 This page provides an overview of the various AI-powered agents being developed as part of the VIDA (Virtual Instructional Design Assistant) project. Each agent addresses specific instructional design needs and is developed within its own repository.
 
+## Agent Categories and Overview
+
+VIDA agents are organized into the following categories to reflect their primary purpose and functionality:
+
+| Category | Description | Agents |
+|----------|-------------|--------|
+| **Content Creation** | Tools that help generate educational content | Learning Objectives Agent, Syllabus Creator, Document Generator |
+| **Accessibility** | Tools focused on making content accessible to all learners | Alt Tag Generator, Text-to-Speech, Speech-to-Text |
+| **Interactive Learning** | Tools that create engaging, interactive learning experiences | Definition Match Game, Educational Game Creator, GRID Visual Novel Engine |
+| **Analysis & Intelligence** | Tools that analyze content and provide insights | Multi-Modal Educational Assistant, Document Analysis, Video/Image Analysis |
+| **Communication** | Tools that facilitate student-teacher communication | Chatbot Pattern, Voice Agent |
+| **Information Retrieval** | Tools that help find and organize information | RAG Pattern Agent |
+
+Currently, VIDA has **4 agents in active development** and **11 planned agents** across these categories, with a focus on Phase 1 implementation of foundational tools.
+
 ## Current Agents
 
 ### Voice Agent
+- **Category**: Communication
 - **Repository**: [Voice Agent Repository](https://github.com/vida-project/voice-agent)
 - **Description**: The Voice Agent provides speech-to-text and text-to-speech capabilities for educators, enabling more accessible content creation and consumption. It can be integrated into various VIDA tools to add voice interaction capabilities.
 - **Key Features**:
@@ -15,74 +31,116 @@ This page provides an overview of the various AI-powered agents being developed 
 - **Status**: Under development - Phase 1
 - **Integration Points**: Can be integrated with Syllabus Creator, Alt Tag Generator, and other VIDA tools
 - **Technical Stack**: Python, Hugging Face speech models, Streamlit for interface
-- **Lead Developer**: [Developer Name]
+- **Lead Developer**: Rick Anderson
+
+### Multi-Modal Educational Assistant
+- **Category**: Analysis & Intelligence
+- **Repository**: [Coming Soon]
+- **Streamlit Cloud**: [Link to app](https://bz-vida-demo.streamlit.app/)
+- **Forked GitHub Repo**: Coming Soon
+- **Evaluation Link**: Coming Soon
+- **Description**: A comprehensive agent that combines multiple AI capabilities to assist educators with content creation, analysis, and transformation across different modalities.
+- **Key Features**:
+  - Document Analysis and extraction
+  - Document Generation
+  - Text-to-Speech conversion
+  - Speech-to-Text transcription
+  - Alt tag generation for images
+  - Video and Image Analysis
+- **Model Implementation**:
+  - Hugging Face - SmolLVM2 (Working)
+  - Anthropic – (In progress)
+  - Hugging Face – Zephyr-7b-beta (In Progress)
+  - Hugging Face – Microsoft/Phi-2 (Working)
+- **Technical Highlights**:
+  - Multi-model architecture allows selecting the optimal model for specific tasks
+  - Unified chat interface with context retention between models
+  - Builds upon previous chatbot project architecture
+  - Model switching for task optimization
+- **Status**: Under development - Phase 1
+- **Lead Developer**: Bryan Zunigas
 
 ### Definition Match Game Agent
+- **Category**: Interactive Learning
 - **Details page**: [Link to VIDA Agents: Word Definition Memory Game in VIDAHub Wiki](https://github.com/RutgersGRID/VIDAHub/wiki/VIDA-Agent:-Word-Definition-Memory-Game)
 - **Repository**: [Link on Streamlink Cloud](https://defmatchdemo.streamlit.app/)
 - **Description**: An agent that generates memory match games using terms and their definitions, creating interactive learning activities that help students reinforce vocabulary and concept comprehension through engaging gameplay.
 - **Status**: Under development - Phase 1
+- **Lead Developer**: Maka Gradin
 
 ### Learning Objectives Agent
+- **Category**: Content Creation
 - **Repository**: [Link to repo](https://github.com/RutgersGRID/VIDA_Learning_Objectives)
 - **Streamlit Cloud** - [Link](https://uoes-learning-objectives.streamlit.app/)
 - **Agent Evaluation** - [Link](https://github.com/RutgersGRID/VIDAHub/wiki/VIDA-Agent-Evaluation:-Learning-Objectives)
 - **Description**: An agent that helps educators create, align, and manage learning objectives for their courses, ensuring proper alignment with curriculum standards and providing suggestions for assessment methods.
 - **Status**: Under development - Phase 1
+- **Lead Developer**: Maka Gradin
 
 ## Planned Agents
 
 ### Alt Tag Generator Agent
+- **Category**: Accessibility
 - **Repository**: [Coming Soon]
 - **Description**: An agent focused on generating appropriate alternative text descriptions for images to improve content accessibility.
 - **Status**: Planned - Phase 1
 
 ### Syllabus Creator Agent
+- **Category**: Content Creation
 - **Repository**: [Coming Soon]
 - **Description**: An agent designed to help faculty create comprehensive, well-structured course syllabi with minimal effort.
 - **Status**: Planned - Phase 1
 
 ### Educational Game Creator Agent
+- **Category**: Interactive Learning
 - **Repository**: [Coming Soon]
 - **Description**: An agent that enables educators to design engaging educational games aligned with learning objectives.
 - **Status**: Planned - Phase 2
 
 ### Character Creator Agent
+- **Category**: Interactive Learning
 - **Repository**: [Coming Soon]
 - **Description**: An agent for generating engaging characters for educational narratives and scenarios.
 - **Status**: Planned - Phase 2
 
 ### Chatbot Pattern Agent
+- **Category**: Communication
 - **Repository**: [Coming Soon]
 - **Description**: A reusable pattern for creating educational chatbots that can be customized for different instructional contexts, providing conversational support for students.
 - **Status**: Planned - Phase 2
 
 ### RAG Pattern Agent
+- **Category**: Information Retrieval
 - **Repository**: [Coming Soon]
 - **Description**: An agent implementing Retrieval-Augmented Generation (RAG) for context-aware information retrieval and response generation based on educational content repositories.
 - **Status**: Planned - Phase 2
 
 ### Text-to-Speech Agent
+- **Category**: Accessibility
 - **Repository**: [Coming Soon] 
 - **Description**: An agent that converts written text to natural-sounding speech, enhancing accessibility and creating audio versions of educational content.
 - **Status**: Planned - Phase 2
 
 ### Speech-to-Text Agent
+- **Category**: Accessibility
 - **Repository**: [Coming Soon]
 - **Description**: An agent that accurately transcribes spoken language to text, enabling voice-based input and content creation for educators.
 - **Status**: Planned - Phase 2
 
 ### Vision to Alt Tags Agent
+- **Category**: Accessibility
 - **Repository**: [Coming Soon]
 - **Description**: An agent that uses computer vision models to analyze images and automatically generate appropriate alternative text descriptions, improving accessibility and saving time for educators.
 - **Status**: Planned - Phase 2
 
 ### Video Summarization Agent
+- **Category**: Analysis & Intelligence
 - **Repository**: [Coming Soon]
 - **Description**: An agent that analyzes educational videos to create concise summaries, chapter markers, and key point extraction, making video content more accessible and easier to navigate.
 - **Status**: Planned - Phase 2
 
 ### GRID Visual Novel Engine Agent
+- **Category**: Interactive Learning
 - **Repository**: [Coming Soon]
 - **Description**: An agent that assists educators in creating educational visual novels and interactive narratives using a spreadsheet-based approach, generating game dialog, story branches, character interactions, and exporting to a playable format.
 - **Status**: Planned - Phase 2

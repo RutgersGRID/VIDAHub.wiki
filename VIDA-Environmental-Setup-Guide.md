@@ -142,4 +142,4 @@ Normally this only happens during project initiation so in the future you will n
 
 ## Streamlit Setup
 
-Streamlit is what is being used for the interface of the projects being created. Streamlit is a Python library that allows for easy app deployment. All you need to do is create the Python code.
+Streamlit is what is being used for the interface of the projects being created. Streamlit is a Python library that allows for easy app deployment. All you need to do is create the Python code.](https://github.com/RutgersGRID/VIDAHub/blob/main/VIDA_Environment_Setup_Guide/vida_environment_setup_Figure_1.1.png)

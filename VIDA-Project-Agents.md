@@ -17,6 +17,19 @@ This page provides an overview of the various AI-powered agents being developed 
 - **Technical Stack**: Python, Hugging Face speech models, Streamlit for interface
 - **Lead Developer**: [Developer Name]
 
+### Definition Match Game Agent
+- **Details page**: [Link to VIDA Agents: Word Definition Memory Game in VIDAHub Wiki](https://github.com/RutgersGRID/VIDAHub/wiki/VIDA-Agent:-Word-Definition-Memory-Game)
+- **Repository**: [Link on Streamlink Cloud](https://defmatchdemo.streamlit.app/)
+- **Description**: An agent that generates memory match games using terms and their definitions, creating interactive learning activities that help students reinforce vocabulary and concept comprehension through engaging gameplay.
+- **Status**: Under development - Phase 1
+
+### Learning Objectives Agent
+- **Repository**: [Link to repo](https://github.com/RutgersGRID/VIDA_Learning_Objectives)
+- **Streamlit Cloud** - [Link](https://uoes-learning-objectives.streamlit.app/)
+- **Agent Evaluation** - [Link](https://github.com/RutgersGRID/VIDAHub/wiki/VIDA-Agent-Evaluation:-Learning-Objectives)
+- **Description**: An agent that helps educators create, align, and manage learning objectives for their courses, ensuring proper alignment with curriculum standards and providing suggestions for assessment methods.
+- **Status**: Under development - Phase 1
+
 ## Planned Agents
 
 ### Alt Tag Generator Agent
@@ -68,19 +81,6 @@ This page provides an overview of the various AI-powered agents being developed 
 - **Repository**: [Coming Soon]
 - **Description**: An agent that analyzes educational videos to create concise summaries, chapter markers, and key point extraction, making video content more accessible and easier to navigate.
 - **Status**: Planned - Phase 2
-
-### Definition Match Game Agent
-- **Details page**: [Link to VIDA Agents: Word Definition Memory Game in VIDAHub Wiki](https://github.com/RutgersGRID/VIDAHub/wiki/VIDA-Agent:-Word-Definition-Memory-Game)
-- **Repository**: [Link on Streamlink Cloud](https://defmatchdemo.streamlit.app/)
-- **Description**: An agent that generates memory match games using terms and their definitions, creating interactive learning activities that help students reinforce vocabulary and concept comprehension through engaging gameplay.
-- **Status**: Planned - Phase 1
-
-### Learning Objectives Agent
-- **Repository**: [Link to repo](https://github.com/RutgersGRID/VIDA_Learning_Objectives)
-- **Streamlit Cloud** - [Link](https://uoes-learning-objectives.streamlit.app/)
-- **Agent Evaluation** - [Link](https://github.com/RutgersGRID/VIDAHub/wiki/VIDA-Agent-Evaluation:-Learning-Objectives)
-- **Description**: An agent that helps educators create, align, and manage learning objectives for their courses, ensuring proper alignment with curriculum standards and providing suggestions for assessment methods.
-- **Status**: Planned - Phase 1
 
 ### GRID Visual Novel Engine Agent
 - **Repository**: [Coming Soon]

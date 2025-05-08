@@ -78,7 +78,7 @@ This page provides an overview of the various AI-powered agents being developed 
 ### Learning Objectives Agent
 - **Repository**: [Link to repo](https://github.com/RutgersGRID/VIDA_Learning_Objectives)
 - **Streamlit Cloud** - [Link](https://uoes-learning-objectives.streamlit.app/)
-- **Agent Evaluation** - [Link](VIDA-Agent-Evaluation:-Learning-Objectives)
+- **Agent Evaluation** - [Link](https://github.com/RutgersGRID/VIDAHub/wiki/VIDA-Agent-Evaluation:-Learning-Objectives)
 - **Description**: An agent that helps educators create, align, and manage learning objectives for their courses, ensuring proper alignment with curriculum standards and providing suggestions for assessment methods.
 - **Status**: Planned - Phase 1
 

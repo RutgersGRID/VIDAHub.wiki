@@ -73,12 +73,12 @@ This page provides an overview of the various AI-powered agents being developed 
 ![Image](https://github.com/user-attachments/assets/98cea875-8f64-4cb0-b2c8-432f0a1afa85)
 - **Repository**: [Link on Streamlink Cloud](https://defmatchdemo.streamlit.app/)
 - **Description**: An agent that generates memory match games using terms and their definitions, creating interactive learning activities that help students reinforce vocabulary and concept comprehension through engaging gameplay.
-- **Status**: Planned - Phase 2
+- **Status**: Planned - Phase 1
 
 ### Learning Objectives Agent
 - **Repository**: [Coming Soon]
 - **Description**: An agent that helps educators create, align, and manage learning objectives for their courses, ensuring proper alignment with curriculum standards and providing suggestions for assessment methods.
-- **Status**: Planned - Phase 2
+- **Status**: Planned - Phase 1
 
 ### GRID Visual Novel Engine Agent
 - **Repository**: [Coming Soon]
@@ -91,6 +91,8 @@ This page provides an overview of the various AI-powered agents being developed 
 - Voice Agent - Initial Development
 - Alt Tag Generator Agent - Initial Development
 - Syllabus Creator Agent - Planning
+- Definition Match Game Agent - Advanced Features
+- Learning Objectives Agent - Advanced Features
 
 ### Phase 2 (Months 5-8)
 - Voice Agent - Enhanced Features
@@ -104,8 +106,8 @@ This page provides an overview of the various AI-powered agents being developed 
 - Speech-to-Text Agent - Initial Development
 - Vision to Alt Tags Agent - Planning
 - Video Summarization Agent - Planning
-- Definition Match Game Agent - Planning
-- Learning Objectives Agent - Planning
+- Definition Match Game Agent - Enhanced Features
+- Learning Objectives Agent - Enhanced Features
 - GRID Visual Novel Engine Agent - Planning
 
 ### Phase 3 (Months 9-12+)
@@ -142,4 +144,4 @@ For more details on the technical implementation of our agent integration framew
 
 ---
 
-*Last updated: April 25, 2025*
+*Last updated: May 8, 2025*

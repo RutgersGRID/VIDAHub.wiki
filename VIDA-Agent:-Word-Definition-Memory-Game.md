@@ -2,7 +2,7 @@
 
 ## Quick Links
 
-- [Play the Game on Streamlit Cloud](https://word-definition-memory-game.streamlit.app)
+- [Play the Game on Streamlit Cloud](https://defmatchdemo.streamlit.app/)
 - [GitHub Repository](https://github.com/uoes-edtech/word-definition-memory-game)
 - [VIDA Project Evaluation](https://vida-project.edu/evaluations/word-definition-game)
 
@@ -11,7 +11,7 @@
 
 The Word Definition Memory Game is an interactive educational tool designed to help students learn and reinforce terminology across various subject areas through gamified matching activities. Developed as part of the VIDA (Virtual Instructional Design Assistant) Project, this game combines cognitive principles of memory and active recall with engaging gameplay to enhance vocabulary acquisition and concept retention.
 
-![Word Definition Memory Game](https://placeholder-image.com/word-definition-game)
+![Image](https://github.com/user-attachments/assets/98cea875-8f64-4cb0-b2c8-432f0a1afa85)
 
 ## Purpose and Educational Value
 

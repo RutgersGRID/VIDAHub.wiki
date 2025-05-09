@@ -1,5 +1,7 @@
 # VIDA Project - Sprint Updates
 
+![Image](https://github.com/user-attachments/assets/535de3e8-e3b0-4351-9caa-23f350d3acee)
+
 ## Current Status
 **Current Phase:** Phase 1 - Infrastructure & Process Development  
 **Current Sprint:** Sprint 3 (May 5-16, 2025)  

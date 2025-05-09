@@ -5,7 +5,8 @@
 **Current Sprint:** Sprint 2 (April 21 - May 2, 2025)  
 **Overall Project Progress:** 15%  
 
-[View Latest Sprint Update →](Sprint-1%E2%80%902-Updates-(April-7%E2%80%90May-2,-2025))
+- [Sprint 1-2 Updates](Sprint-1%E2%80%902-Updates-(April-7%E2%80%90May-2,-2025))
+- [Sprint 3 Updates(Sprint-3-Updates)
 
 ## Project Phases Overview
 

@@ -6,6 +6,8 @@ VIDA (Virtual Instructional Design Assistant) is an evolving platform designed t
 
 See :[User Stories by Implementation Phase](User-Stories)
 
+![Image](https://github.com/user-attachments/assets/535de3e8-e3b0-4351-9caa-23f350d3acee)
+
 ## Phase 1: Infrastructure & Process Development
 
 <img width="985" alt="Image" src="https://github.com/user-attachments/assets/1702792a-68b0-4eb7-9ce3-93be13034b20" />

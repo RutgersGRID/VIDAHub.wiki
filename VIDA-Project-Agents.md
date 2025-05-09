@@ -64,7 +64,7 @@ Currently, VIDA has **4 agents in active development** and **11 planned agents**
 - **Category**: Interactive Learning
 - **Details page**: [Link to VIDA Agents: Word Definition Memory Game in VIDAHub Wiki](https://github.com/RutgersGRID/VIDAHub/wiki/VIDA-Agent:-Word-Definition-Memory-Game)
 - **Repository**: [GitHub Repo](https://github.com/RutgersGRID/definition_match)
--- **Streamlit App**: [Link on Streamlink Cloud](https://defmatchdemo.streamlit.app/)
+- **Streamlit App**: [Link on Streamlink Cloud](https://defmatchdemo.streamlit.app/)
 - **Description**: An agent that generates memory match games using terms and their definitions, creating interactive learning activities that help students reinforce vocabulary and concept comprehension through engaging gameplay.
 - **Status**: Under development - Phase 1
 - **Lead Developer**: Maka Gradin

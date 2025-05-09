@@ -35,8 +35,8 @@ Currently, VIDA has **4 agents in active development** and **11 planned agents**
 
 ### Multi-Modal Educational Assistant
 - **Category**: Analysis & Intelligence
-- **Repository**: [Coming Soon]
-- **Streamlit Cloud**: [Link to app](https://bz-vida-demo.streamlit.app/)
+- **Repository**: [Forked repo link](https://github.com/RutgersGRID/bz-vida-demo-app)
+- **Streamlit Cloud**: [Link to app on streamlit](https://bz-vida-demo.streamlit.app/)
 - **Forked GitHub Repo**: Coming Soon
 - **Evaluation Link**: Coming Soon
 - **Description**: A comprehensive agent that combines multiple AI capabilities to assist educators with content creation, analysis, and transformation across different modalities.

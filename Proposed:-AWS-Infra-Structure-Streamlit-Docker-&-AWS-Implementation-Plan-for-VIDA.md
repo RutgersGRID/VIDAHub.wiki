@@ -2,6 +2,8 @@
 
 ![Image](https://github.com/user-attachments/assets/58c19310-9668-472d-9343-24e643e2c67f)
 
+See: [Link to EmTech Cloud Repo](https://github.com/RutgersGRID/emtech-cloud/tree/main)
+
 ## Overview
 
 This implementation plan outlines how to containerize Streamlit applications from the rutgersgrid GitHub organization and deploy them to AWS in a cost-optimized manner. The approach follows a multi-app container architecture that bundles applications for efficient resource utilization.

@@ -69,7 +69,7 @@ Currently, VIDA has **4 agents in active development** and **11 planned agents**
 - **Status**: Under development - Phase 1
 - **Lead Developer**: Maka Gradin
 
-### Learning Objectives Agent
+### Learning Objectives Agent (Top Priority)
 - **Category**: Content Creation
 - **Repository**: [Link to repo](https://github.com/RutgersGRID/VIDA_Learning_Objectives)
 - **Streamlit Cloud** - [Link](https://uoes-learning-objectives.streamlit.app/)
@@ -80,7 +80,7 @@ Currently, VIDA has **4 agents in active development** and **11 planned agents**
 
 ## Planned Agents
 
-### Alt Tag Generator Agent
+### Alt Tag Generator Agent (Top Priority)
 - **Category**: Accessibility
 - **Repository**: [Coming Soon]
 - **Description**: An agent focused on generating appropriate alternative text descriptions for images to improve content accessibility.
@@ -128,13 +128,13 @@ Currently, VIDA has **4 agents in active development** and **11 planned agents**
 - **Description**: An agent that accurately transcribes spoken language to text, enabling voice-based input and content creation for educators.
 - **Status**: Planned - Phase 2
 
-### Vision to Alt Tags Agent
+### Vision to Alt Tags Agent (Top Priority)
 - **Category**: Accessibility
 - **Repository**: [Coming Soon]
 - **Description**: An agent that uses computer vision models to analyze images and automatically generate appropriate alternative text descriptions, improving accessibility and saving time for educators.
 - **Status**: Planned - Phase 2
 
-### Video Summarization Agent
+### Video Summarization Agent (Top Priority)
 - **Category**: Analysis & Intelligence
 - **Repository**: [Coming Soon]
 - **Description**: An agent that analyzes educational videos to create concise summaries, chapter markers, and key point extraction, making video content more accessible and easier to navigate.

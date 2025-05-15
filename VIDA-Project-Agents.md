@@ -35,7 +35,7 @@ Currently, VIDA has **4 agents in active development** and **11 planned agents**
 
 ### Multi-Modal Educational Assistant
 - **Category**: Analysis & Intelligence
-- **Repository**: [Forked repo link](https://github.com/RutgersGRID/bz-vida-demo-app)
+- **Repository**: [Multi-Modal Education Assistant Repo link](https://github.com/RutgersGRID/bz-vida-demo-app)
 - **Streamlit Cloud**: [Link to app on streamlit](https://bz-vida-demo.streamlit.app/)
 - **Forked GitHub Repo**: Coming Soon
 - **Evaluation Link**: Coming Soon

@@ -21,7 +21,7 @@ Currently, VIDA has **4 agents in active development** and **11 planned agents**
 
 ### Voice Agent
 - **Category**: Communication
-- **Repository**: [Voice Agent Repository](https://github.com/vida-project/voice-agent)
+- **Repository**: [Voice Agent Repository](https://github.com/RutgersGRID/vida-assistant)
 - **Description**: The Voice Agent provides speech-to-text and text-to-speech capabilities for educators, enabling more accessible content creation and consumption. It can be integrated into various VIDA tools to add voice interaction capabilities.
 - **Key Features**:
   - Audio transcription for lecture recordings

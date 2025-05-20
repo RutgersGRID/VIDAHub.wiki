@@ -9,15 +9,48 @@ VIDA agents are organized into the following categories to reflect their primary
 | Category | Description | Agents |
 |----------|-------------|--------|
 | **Content Creation** | Tools that help generate educational content | Learning Objectives Agent, Syllabus Creator, Document Generator |
-| **Accessibility** | Tools focused on making content accessible to all learners | Alt Tag Generator, Text-to-Speech, Speech-to-Text |
+| **Accessibility** | Tools focused on making content accessible to all learners | **ALLY Assistant**, Alt Tag Generator, Text-to-Speech, Speech-to-Text |
 | **Interactive Learning** | Tools that create engaging, interactive learning experiences | Definition Match Game, Educational Game Creator, GRID Visual Novel Engine |
 | **Analysis & Intelligence** | Tools that analyze content and provide insights | Multi-Modal Educational Assistant, Document Analysis, Video/Image Analysis |
-| **Communication** | Tools that facilitate student-teacher communication | Chatbot Pattern, Voice Agent |
+| **Communication** | Tools that facilitate student-teacher communication | **HUHY - Help Us Help You**, Chatbot Pattern, Voice Agent |
 | **Information Retrieval** | Tools that help find and organize information | RAG Pattern Agent |
 
-Currently, VIDA has **4 agents in active development** and **11 planned agents** across these categories, with a focus on Phase 1 implementation of foundational tools.
+Currently, VIDA has **6 agents in active development** and **11 planned agents** across these categories, with a focus on Phase 1 implementation of foundational tools.
 
 ## Current Agents
+
+### HUHY - Help Us Help You (TOP PRIORITY)
+- **Category**: Communication
+- **Repository**: [Coming Soon]
+- **Description**: A sophisticated assistant that guides faculty members through identifying and describing their specific needs, allowing UOES (University Office of Educational Services) to more effectively support them. This tool serves as a needs assessment and service request interface that helps faculty articulate their challenges and requirements.
+- **Key Features**:
+  - Interactive needs assessment questionnaire
+  - AI-guided problem identification workflow
+  - Service categorization and matching
+  - Request prioritization system
+  - Integration with UOES service ticketing
+  - Faculty request tracking dashboard
+  - Follow-up and feedback collection
+- **Status**: Planned - Phase 1 (TOP PRIORITY)
+- **Integration Points**: UOES ticketing system, other VIDA tools
+- **Technical Stack**: Python, Streamlit, NLP for request analysis
+- **Lead Developer**: TBD
+
+### ALLY Assistant (TOP PRIORITY)
+- **Category**: Accessibility
+- **Repository**: [Coming Soon]
+- **Description**: An agent that integrates with Canvas' ALLY tool to help educators improve the accessibility of their course content. This assistant provides automated accessibility analysis, remediation recommendations, and alternative format creation for educational materials.
+- **Key Features**:
+  - Integration with Canvas ALLY accessibility checker
+  - Automated accessibility analysis of documents, PDFs, images, and other content
+  - Remediation recommendations with step-by-step guidance
+  - Alternative format generation (HTML, audio, electronic braille, etc.)
+  - Accessibility score tracking and improvement metrics
+  - Batch processing capabilities for multiple files
+- **Status**: Planned - Phase 1 (TOP PRIORITY)
+- **Integration Points**: Canvas LMS, other VIDA accessibility tools
+- **Technical Stack**: Python, Streamlit, Canvas API, ALLY API
+- **Lead Developer**: TBD
 
 ### Voice Agent
 - **Category**: Communication
@@ -149,6 +182,8 @@ Currently, VIDA has **4 agents in active development** and **11 planned agents**
 ## Agent Development Roadmap
 
 ### Phase 1 (Months 1-4)
+- **HUHY - Help Us Help You** - Initial Development (TOP PRIORITY)
+- **ALLY Assistant** - Initial Development (TOP PRIORITY)
 - Voice Agent - Initial Development
 - Alt Tag Generator Agent - Initial Development
 - Syllabus Creator Agent - Planning
@@ -156,6 +191,8 @@ Currently, VIDA has **4 agents in active development** and **11 planned agents**
 - Learning Objectives Agent - Advanced Features
 
 ### Phase 2 (Months 5-8)
+- **HUHY - Help Us Help You** - Enhanced Features
+- **ALLY Assistant** - Enhanced Features
 - Voice Agent - Enhanced Features
 - Alt Tag Generator Agent - Enhanced Features
 - Syllabus Creator Agent - Initial Development
@@ -205,4 +242,4 @@ For more details on the technical implementation of our agent integration framew
 
 ---
 
-*Last updated: May 8, 2025*
+*Last updated: May 20, 2025*

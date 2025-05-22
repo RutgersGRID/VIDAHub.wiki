@@ -4,6 +4,9 @@
 
 ALLY (Accessibility Learning & Literacy Yielder) Assistant is an AI-powered tool within the VIDA (Virtual Instructional Design Assistant) ecosystem designed to help educators create accessible educational content. ALLY focuses specifically on ensuring educational materials meet accessibility standards, making learning content available to all students regardless of disabilities or learning differences.
 
+![Image](https://github.com/user-attachments/assets/ed56f0e1-1cc3-4044-b4b9-fcee5e6127f0)
+
+
 ## Purpose
 
 The primary purpose of ALLY Assistant is to:

@@ -6,6 +6,9 @@ ALLY (Accessibility Learning & Literacy Yielder) Assistant is an AI-powered tool
 
 ![Image](https://github.com/user-attachments/assets/ed56f0e1-1cc3-4044-b4b9-fcee5e6127f0)
 
+## Intro to Ally
+
+https://www.youtube.com/watch?v=l-UomH_7vME&t=17s
 
 ## Purpose
 

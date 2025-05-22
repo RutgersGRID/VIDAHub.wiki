@@ -38,6 +38,7 @@ Currently, VIDA has **6 agents in active development** and **11 planned agents**
 
 ### ALLY Assistant (TOP PRIORITY)
 - **Category**: Accessibility
+- **Agent Wiki Page: [Ally Assistant on wiki](ALLY-Assistant)
 - **Repository**: [Coming Soon]
 - **Description**: An agent that integrates with Canvas' ALLY tool to help educators improve the accessibility of their course content. This assistant provides automated accessibility analysis, remediation recommendations, and alternative format creation for educational materials.
 - **Key Features**:

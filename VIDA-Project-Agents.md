@@ -105,7 +105,7 @@ Currently, VIDA has **6 agents in active development** and **11 planned agents**
 
 ### Learning Objectives Agent (Top Priority)
 - **Category**: Content Creation
-- **Repository**: [Link to repo](https://github.com/RutgersGRID/VIDA_Learning_Objectives)
+- **Repository**: [Link to repo](https://github.com/RutgersGRID/VIDA_Learning_Objectives), [V2](https://github.com/RutgersGRID/VIDA_Learning_Objectives_v2)
 - **Streamlit Cloud** - [Link](https://uoes-learning-objectives.streamlit.app/)
 - **Agent Evaluation** - [Link](https://github.com/RutgersGRID/VIDAHub/wiki/VIDA-Agent-Evaluation:-Learning-Objectives)
 - **Description**: An agent that helps educators create, align, and manage learning objectives for their courses, ensuring proper alignment with curriculum standards and providing suggestions for assessment methods.

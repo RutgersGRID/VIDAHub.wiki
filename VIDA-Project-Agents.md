@@ -40,7 +40,7 @@ Currently, VIDA has **6 agents in active development** and **11 planned agents**
 - **Category**: Accessibility
 - **Agent Wiki Page: [Ally Assistant on wiki](https://github.com/RutgersGRID/VIDAHub/wiki/Agent:-ALLY-Assistant)
 - **Repository**: [Coming Soon]
-- **Description**: An agent that integrates with Canvas' ALLY tool to help educators improve the accessibility of their course content. This assistant provides automated accessibility analysis, remediation recommendations, and alternative format creation for educational materials.
+- **Description**: An agent you can copy the ALLY tool report into and have it guide you through making the suggested changes.  (was: An agent that integrates with Canvas' ALLY tool to help educators improve the accessibility of their course content. This assistant provides automated accessibility analysis, remediation recommendations, and alternative format creation for educational materials.)
 - **Key Features**:
   - Integration with Canvas ALLY accessibility checker
   - Automated accessibility analysis of documents, PDFs, images, and other content

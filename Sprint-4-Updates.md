@@ -13,6 +13,7 @@ This sprint marked significant progress in establishing the VIDA project's techn
 
 ### Application Development
 The **Learning Objectives Assistant** continues to be refined based on early user feedback, with improvements to its AI-generated suggestions and user interface. This iterative development approach is helping us create more effective educational tools.
+update: 6/3 - Maka met with Dena and provided feedback that will direct further development. Maka has created a design doc for the new version.
 
 ### Process Improvements
 We've enhanced our project management capabilities by implementing **GitHub and Monday.com integration**, creating a seamless workflow for tracking development progress and managing tasks across teams.

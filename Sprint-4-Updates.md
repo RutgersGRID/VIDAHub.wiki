@@ -9,7 +9,7 @@
 ## 📋 Executive Summary
 
 ### Key Achievements
-This sprint marked significant progress in establishing the VIDA project's technical foundation. We successfully completed the **AWS infrastructure integration** and **automation setup**, achieving a major milestone with our **automated deployment pipeline**. This infrastructure now enables rapid deployment of educational tools from development to production.
+This sprint marked significant progress in establishing the VIDA project's technical foundation. We setup the **AWS infrastructure integration** and **automation setup**, achieving a major milestone with our **automated deployment pipeline**. This infrastructure now needs to be tested. once verified, this enables rapid deployment of educational tools from development to production.
 
 ### Application Development
 The **Learning Objectives Assistant** continues to be refined based on early user feedback, with improvements to its AI-generated suggestions and user interface. This iterative development approach is helping us create more effective educational tools.

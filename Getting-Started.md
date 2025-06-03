@@ -1,5 +1,7 @@
 # Getting Started with VIDA
 
+# Needs updating (6/3/25)
+
 This guide will help new team members join the VIDA project and start contributing effectively.
 
 See: 

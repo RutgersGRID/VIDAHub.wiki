@@ -76,7 +76,8 @@ Currently, VIDA has **1 agent in active development (Canvas Backup Course Explor
 
 ### Canvas Backup Course Explorer (ALLY Foundation Agent)
 - **Category**: Analysis & Intelligence / Canvas Integration
-- **Repository**: [Coming Soon]
+- **Wiki Details: [Canvas Explorer](https://github.com/RutgersGRID/VIDAHub/wiki/VIDA-Agent:-Canvas-Backup-Explorer)
+- **Repository**: [GitHub Repo](https://github.com/RutgersGRID/canvas_rag)
 - **Created**: June 21, 2025
 - **Description**: A foundational agent that provides Canvas course backup functionality with integrated editing, chat capabilities, and ALLY report ingestion. This agent serves as a technical foundation for ALLY Assistant development and Canvas LMS integration.
 - **Key Features**:

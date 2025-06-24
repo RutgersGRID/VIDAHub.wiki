@@ -74,7 +74,7 @@ Currently, VIDA has **1 agent in active development (Canvas Backup Course Explor
 
 ## Current Agents in Development
 
-### Canvas Backup Course Explorer (ALLY Foundation Agent)
+### Canvas Backup Course Explorer 
 - **Category**: Analysis & Intelligence / Canvas Integration
 - **Wiki Details**: [Canvas Explorer](https://github.com/RutgersGRID/VIDAHub/wiki/VIDA-Agent:-Canvas-Backup-Explorer)
 - **Repository**: [GitHub Repo](https://github.com/RutgersGRID/canvas_rag)

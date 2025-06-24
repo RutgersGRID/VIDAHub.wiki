@@ -2,20 +2,19 @@
 
 ![Image](https://github.com/user-attachments/assets/d8b81763-2675-4e1b-b562-443da32b8452)
 
+
 ## Current Status
 **Current Phase:** Phase 1 - Infrastructure & Process Development  
-**Current Sprint:** Sprint 4 (May 19-30, 2025)  
-**Overall Project Progress:** 35%  
+**Current Sprint:** Sprint 6 (June 16-27, 2025)  
+**Overall Project Progress:** 45%  
 
-- [Sprint 1-2 Updates](Sprint-1%E2%80%902-Updates-(April-7%E2%80%90May-2,-2025))
-- [Sprint 3 Updates](Sprint-3-Updates)
-- [Sprint 4 Updates](Sprint-4-Updates)
+[View Latest Sprint Update →](Sprint-5-6-Combined-Update)
 
 ## Project Phases Overview
 
 ### Phase 1: Infrastructure & Process Development
-**Timeline:** Sprints 1-4 (April - June 2025)  
-**Status:** In Progress - 75% Complete
+**Timeline:** Sprints 1-6 (April - June 2025)  
+**Status:** In Progress - 85% Complete
 
 Phase 1 focuses on establishing the foundational infrastructure, workflows, and initial tools to demonstrate the concept and value proposition. This phase is building the technical foundation that will support all future development, including development environments, AI integration pipelines, and containerization.
 
@@ -27,22 +26,23 @@ Phase 1 focuses on establishing the foundational infrastructure, workflows, and 
 - Automated deployment pipeline ✅
 - Initial prototypes (Learning Objectives Assistant, Definition Match Game) ✅
 - Project onboarding materials for stakeholders 🔄
+- DNS/SSL automation for EmTech Cloud 🔄
 
 ### Phase 2: Tool Dashboard & Resource Hub
-**Timeline:** Sprints 5-8 (June - August 2025)  
+**Timeline:** Sprints 7-10 (July - September 2025)  
 **Status:** Planned
 
 Phase 2 will create a centralized platform for accessing tools and resources, expanding the available tool set, and refining the user experience. This phase will develop the user-facing interfaces and grow our collection of educational tools.
 
 **Key Deliverables:**
 - VIDA Dashboard with user authentication
-- Expanded tool collection
+- Expanded tool collection (ALLY Assistant prioritized)
 - Resource hub with educational technology resources
-- LMS integration options
+- Canvas LMS integration options
 - User feedback mechanisms
 
 ### Phase 3: End-User Tool Creation Platform
-**Timeline:** Sprints 9-12+ (August - October 2025)  
+**Timeline:** Sprints 11-14+ (October 2025 - January 2026)  
 **Status:** Planned
 
 Phase 3 will empower end users to create their own tools through an intuitive interface, expanding platform capabilities, and creating a sustainable ecosystem. This phase will transform VIDA from a tool collection to a platform where educators can create their own solutions.
@@ -62,48 +62,73 @@ Phase 3 will empower end users to create their own tools through an intuitive in
 
 | Sprint Report | Dates | Phase | Focus Area | Status |
 |---------------|-------|-------|------------|--------|
-| [Sprint 1](Sprint-1%E2%80%902-Updates-(April-7%E2%80%90May-2,-2025)) | April 7-18 | Phase 1 | Project Setup & Onboarding | ✅ Completed |
-| [Sprint 2](Sprint-1%E2%80%902-Updates-(April-7%E2%80%90May-2,-2025)) | April 21 - May 2 | Phase 1 | AI Integration Pipelines | ✅ Completed |
+| [Sprints 1-2](Sprint-1-2-Updates) | April 7 - May 2 | Phase 1 | Project Setup & AI Integration | ✅ Completed |
 | [Sprint 3](Sprint-3-Updates) | May 5-16 | Phase 1 | Docker & AWS Configuration | ✅ Completed |
-| [Sprint 4](Sprint-4-Updates) | May 19-30 | Phase 1 | Infrastructure Completion & Initial Applications | 🔄 In Progress |
-| Sprint 5 | June 2-13 | Phase 1/2 | Phase 1 Completion & Phase 2 Setup | 📅 Planned |
-| Sprint 6 | June 16-27 | Phase 2 | Dashboard Development | 📅 Planned |
+| [Sprint 4](Sprint-4-Updates) | May 19-30 | Phase 1 | Infrastructure Completion & Initial Applications | ✅ Completed |
+| [Sprint 5](Sprint-5-6-Combined-Update) | June 2-13 | Phase 1 | Stakeholder Engagement (Infrastructure Paused) | ✅ Completed |
+| [Sprint 6](Sprint-5-6-Combined-Update) | June 16-27 | Phase 1 | Infrastructure Testing & Documentation | 🔄 In Progress |
 
 ### 2025 Q3 (July - September)
 
 | Sprint Report | Dates | Phase | Focus Area | Status |
 |---------------|-------|-------|------------|--------|
-| Sprint 7 | July 7-18 | Phase 2 | Tool Collection Expansion | 📅 Planned |
-| Sprint 8 | July 21 - Aug 1 | Phase 2 | Resource Hub | 📅 Planned |
-| Sprint 9 | Aug 4-15 | Phase 2/3 | Phase 2 Completion & Phase 3 Setup | 📅 Planned |
-| Sprint 10 | Aug 18-29 | Phase 3 | End-User Tool Creation | 📅 Planned |
-| Sprint 11 | Sep 1-12 | Phase 3 | Marketplace Development | 📅 Planned |
-| Sprint 12 | Sep 15-26 | Phase 3 | Advanced Integrations | 📅 Planned |
+| Sprint 7 | July 7-18 | Phase 1/2 | Phase 1 Completion & Phase 2 Setup | 📅 Planned |
+| Sprint 8 | July 21 - Aug 1 | Phase 2 | Dashboard Development | 📅 Planned |
+| Sprint 9 | Aug 4-15 | Phase 2 | Tool Collection Expansion | 📅 Planned |
+| Sprint 10 | Aug 18-29 | Phase 2 | Resource Hub & LMS Integration | 📅 Planned |
 
-## Latest Sprint Highlight: Sprint 4 (May 19-30)
+### 2025 Q4 (October - December)
+
+| Sprint Report | Dates | Phase | Focus Area | Status |
+|---------------|-------|-------|------------|--------|
+| Sprint 11 | Oct 6-17 | Phase 2/3 | Phase 2 Completion & Phase 3 Setup | 📅 Planned |
+| Sprint 12 | Oct 20-31 | Phase 3 | End-User Tool Creation | 📅 Planned |
+| Sprint 13 | Nov 3-14 | Phase 3 | Marketplace Development | 📅 Planned |
+| Sprint 14 | Nov 17-28 | Phase 3 | Advanced Integrations | 📅 Planned |
+
+## Latest Sprint Highlights: Sprints 5-6 (June 2-27)
+
+### Strategic Development Pause & Recovery
+- **Sprint 5**: Infrastructure development paused due to Rick Anderson (Technical Lead) out for workshops
+- **Sprint 6**: Rick returned with focus on **testing automation pipeline from GitHub to AWS**
+- **Strategic Focus Shift**: Emphasized stakeholder engagement and requirements gathering during infrastructure pause
 
 ### Key Achievements
-- ✅ **AWS infrastructure integration and automation setup completed** - Enabling rapid deployment
-- ✅ **Automated deployment pipeline established** - From development to production
-- ✅ **GitHub and Monday.com integration** - Seamless project tracking
-- 🔄 **Learning Objectives Assistant** - Continuing refinement based on user feedback
+- ✅ **Stakeholder Engagement** - Successful collaboration sessions with instructional designers
+- ✅ **Agent Prioritization** - Established priority order: ALLY Assistant, Learning Objectives, Voice Assistant, HUHY
+- ✅ **Infrastructure Testing** - Rick's primary focus on GitHub to AWS automation pipeline validation
+- ✅ **Documentation Enhancement** - Improved project documentation and knowledge management
+- ✅ **Team Development** - Eric Yang onboarding and team knowledge transfer sessions
 
-### Current Focus
-- 🎯 **Stakeholder Engagement** - Project manager developing onboarding materials for UOES
-- 🎯 **AI Agent Prioritization** - ALLY Assistant, Learning Objectives, Voice Assistant, HUHY
-- 📝 **Technical Documentation** - Updating Streamlit template instructions
-- 🔒 **Infrastructure Needs** - DNS/SSL setup for cloud infrastructure
+### Current Sprint 6 Focus Areas
+- 🎯 **Infrastructure Testing** - Rick's primary focus on automation pipeline from GitHub to AWS
+- 🎯 **Stakeholder Integration** - Meeting with IDs for app/feature prioritization
+- 🎯 **ALLY Assistant Research** - Understanding ALLY system for agent design
+- 🎯 **Learning Objectives Update** - Enhancing app to meet instructional designer needs
+- 🎯 **Security Implementation** - DNS integration and SSL certificate automation
 
-### Sprint 4 Progress
-- **Completion Rate:** 58% (18 of 31 items completed)
-- **In Progress:** 8 items including multi-app Docker container and cost analysis dashboard
-- **Ready to Start:** Phase 2 planning, user testing coordination, security audit
+### Sprint 6 Progress Summary
+- **Total Active Items:** 17
+- **Current Sprint Items:** 15
+- **In Review:** 1 item
+- **Backlog:** 2 items
+- **Primary Focus:** Infrastructure testing and stakeholder engagement
 
-### Upcoming in Sprint 5
-- Complete all remaining Phase 1 deliverables
-- Conduct comprehensive system testing
-- Begin Phase 2 with VIDA Dashboard development
-- Design user authentication system
+### Agent Priority Results from Stakeholder Engagement
+
+**Tier 1 Priority:**
+1. **ALLY Assistant** - Accessibility-focused tool (highest user need)
+2. **Learning Objectives Assistant** - Already in development, high faculty value
+
+**Tier 2 Priority:**
+3. **Voice Assistant** - Enhancing accessibility across tools
+4. **HUHY (Help Us Help You)** - Supporting specialized instructional design needs
+
+### Upcoming in Sprint 7
+- Complete Phase 1 infrastructure testing and validation
+- Finalize DNS/SSL automation for professional system access
+- Begin Phase 2 planning with dashboard development
+- Launch ALLY Assistant development based on stakeholder requirements
 
 ## Key Project Resources
 
@@ -113,7 +138,24 @@ Phase 3 will empower end users to create their own tools through an intuitive in
 - [GitHub Workflow Process](GitHub-Workflow)
 - [Project Guiding Pillars](Project-Guiding-Pillars)
 - [Deployment Architecture](Deployment-Architecture)
+- [VIDA Project Agents](VIDA-Project-Agents)
+- [ALLY Assistant Overview](ALLY-Assistant-Overview)
+
+## Strategic Notes
+
+### Development Approach Insights
+The strategic pause during Sprint 5 provided valuable insights:
+- **Stakeholder engagement timing** proves crucial for requirements clarification
+- **Flexible sprint planning** allows effective resource reallocation
+- **Documentation investment** enhances team collaboration and development efficiency
+
+### Infrastructure Maturity
+With Rick's return in Sprint 6, the focus on testing the automation pipeline from GitHub to AWS represents a critical milestone in establishing a reliable, scalable development and deployment framework.
+
+### User-Centered Development
+The emphasis on stakeholder engagement has resulted in clear agent prioritization based on actual user needs, ensuring development resources focus on highest-impact tools.
 
 ---
 
-*Last updated: May 26, 2025*
+*Last updated: June 27, 2025*  
+*For questions about sprint updates, contact the Project Management team or post in the #uoes-vida Slack channel.*

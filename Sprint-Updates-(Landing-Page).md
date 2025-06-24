@@ -1,6 +1,6 @@
 # VIDA Project - Sprint Updates
 
-![Image](https://github.com/user-attachments/assets/d8b81763-2675-4e1b-b562-443da32b8452)
+[View project roadmap](https://rutgersgrid.github.io/VIDAHub/vida-roadmap.html)
 
 
 ## Current Status

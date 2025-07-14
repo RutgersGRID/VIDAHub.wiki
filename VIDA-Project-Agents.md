@@ -28,7 +28,7 @@ This page provides an overview of the various AI-powered agents being developed 
 
 ### Learning Objectives Agent (TOP PRIORITY)
 - **Category**: Content Creation
-- **Monday Project: [Link](https://rudocs.monday.com/boards/9284363473)
+- **Monday Project**: [Link](https://rudocs.monday.com/boards/9284363473)
 - **Repository**: [Link to repo](https://github.com/RutgersGRID/VIDA_Learning_Objectives), [V2](https://github.com/RutgersGRID/VIDA_Learning_Objectives_v2)
 - **Streamlit Cloud**: [Link](https://uoes-learning-objectives.streamlit.app/)
 - **Agent Evaluation**: [Link](https://github.com/RutgersGRID/VIDAHub/wiki/VIDA-Agent-Evaluation:-Learning-Objectives)

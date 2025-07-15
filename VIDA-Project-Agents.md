@@ -6,7 +6,7 @@ This page provides an overview of the various AI-powered agents being developed 
 
 ### ALLY Assistant (TOP PRIORITY)
 - **Category**: Accessibility
-- **Agent Wiki Page**: [Ally Assistant on wiki](https://github.com/RutgersGRID/VIDAHub/wiki/Agent:-ALLY-Assistant)
+- **Agent Wiki Page**: [Ally Assistant on wiki](https://github.com/RutgersGRID/VIDAHub/wiki/Agent%E2%80%90ALLY-Assistant)
 - **Repository**: [Coming Soon]
 - **Description**: An agent you can copy the ALLY tool report into and have it guide you through making the suggested changes. This assistant provides automated accessibility analysis, remediation recommendations, and alternative format creation for educational materials.
 - **Key Features**:
@@ -77,7 +77,7 @@ Currently, VIDA has **1 agent in active development (Canvas Backup Course Explor
 
 ### Canvas Backup Course Explorer 
 - **Category**: Analysis & Intelligence / Canvas Integration
-- **Wiki Details**: [Canvas Explorer](https://github.com/RutgersGRID/VIDAHub/wiki/VIDA-Agent:-Canvas-Backup-Explorer)
+- **Wiki Details**: [Canvas Explorer](https://github.com/RutgersGRID/VIDAHub/wiki/Agent%E2%80%90Canvas-Backup-Explorer)
 - **Repository**: [GitHub Repo](https://github.com/RutgersGRID/canvas_rag)
 - **Created**: June 21, 2025
 - **Description**: A foundational agent that provides Canvas course backup functionality with integrated editing, chat capabilities, and ALLY report ingestion. This agent serves as a technical foundation for ALLY Assistant development and Canvas LMS integration.
@@ -138,7 +138,7 @@ These agents were developed as proof-of-concept and experimental implementations
 
 ### Definition Match Game Agent (EXPERIMENTAL)
 - **Category**: Interactive Learning
-- **Details page**: [Link to VIDA Agents: Word Definition Memory Game in VIDAHub Wiki](https://github.com/RutgersGRID/VIDAHub/wiki/VIDA-Agent:-Word-Definition-Memory-Game)
+- **Details page**: [Link to VIDA Agents: Word Definition Memory Game in VIDAHub Wiki](https://github.com/RutgersGRID/VIDAHub/wiki/Agent%E2%80%90Word-Definition-Memory-Game)
 - **Repository**: [GitHub Repo](https://github.com/RutgersGRID/definition_match)
 - **Streamlit App**: [Link on Streamlink Cloud](https://defmatchdemo.streamlit.app/)
 - **Description**: An experimental agent that generates memory match games using terms and their definitions, creating interactive learning activities that help students reinforce vocabulary and concept comprehension through engaging gameplay.

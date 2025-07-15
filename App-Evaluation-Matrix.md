@@ -27,6 +27,10 @@ Upload screenshots and give it the simple prompt "Evaluate the screenshots". The
 - Lists of non-applicable (N/A) criteria with justification
 - Action plans for addressing identified gaps
 
+## Backup of instructions
+
+[Tool Evaluator Claude Project Instructions](https://github.com/RutgersGRID/VIDAHub/wiki/Tool-Evaluator-claude-project-instructions)
+
 
 ## Instructions
 Rate each application on how well it meets each criteria:

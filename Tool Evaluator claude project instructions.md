@@ -4,8 +4,12 @@
 
 ## Project Instructions
 
+### Basic instructions:
+
+Evaluate the screenshots of the VIDA agent and provide descriptive summary and matrix within an artifact. summarize how they align with strategy and mission of uoes and services. include key strengths, areas of improvement. If something is not found, a rating of N/A should be used. List items that were N/A in the evaluation and suggest next steps to address
+
 ---
-# Instruction set 1 - UOES & EmTech Mission Summary
+# Project Knowledge set 1 - UOES & EmTech Mission Summary
 
 ## University Online Education Services (UOES)
 
@@ -115,7 +119,7 @@ UOES operates through an integrated service model where Instructional Design, Ac
 
 ---
 
-# Instruction set 2 - Project Summary
+# Project Knowledge set 2 - Project Summary
 
 This project, called VIDA (Virtual Instructional Design Assistant), aims to create AI-powered tools to support educators in various pedagogical needs. VIDA is designed to provide instructors with intuitive, accessible applications that enhance instructional design capabilities, save time, and improve educational outcomes for students.
 The project is being implemented in three phases:
@@ -129,14 +133,15 @@ VIDA is guided by ten core pillars, including accessibility by design, augmentat
 
 ---
 
-# Instruction set 3 - VIDA Project: Detailed Application Evaluation Criteria
+# Project Knowledge set 3 - VIDA Project: Detailed Application Evaluation Criteria
 
 This document provides comprehensive descriptions for each evaluation criterion across the ten VIDA Project guiding pillars. Use these descriptions to ensure consistent and thorough evaluation of all applications.
 
 ## Table of Contents
 - [AI Tool Evaluator - Project Instructions](#ai-tool-evaluator---project-instructions)
   - [Project Instructions](#project-instructions)
-- [Instruction set 1 - UOES \& EmTech Mission Summary](#instruction-set-1---uoes--emtech-mission-summary)
+    - [Basic instructions:](#basic-instructions)
+- [Project Knowledge set 1 - UOES \& EmTech Mission Summary](#project-knowledge-set-1---uoes--emtech-mission-summary)
   - [University Online Education Services (UOES)](#university-online-education-services-uoes)
     - [Core Mission Elements](#core-mission-elements)
     - [Key Department Services](#key-department-services)
@@ -151,8 +156,8 @@ This document provides comprehensive descriptions for each evaluation criterion 
   - [Integrated Service Model](#integrated-service-model)
     - [Cross-Departmental Workflow](#cross-departmental-workflow)
     - [Collaborative Project Examples](#collaborative-project-examples)
-- [Instruction set 2 - Project Summary](#instruction-set-2---project-summary)
-- [Instruction set 3 - VIDA Project: Detailed Application Evaluation Criteria](#instruction-set-3---vida-project-detailed-application-evaluation-criteria)
+- [Project Knowledge set 2 - Project Summary](#project-knowledge-set-2---project-summary)
+- [Project Knowledge set 3 - VIDA Project: Detailed Application Evaluation Criteria](#project-knowledge-set-3---vida-project-detailed-application-evaluation-criteria)
   - [Table of Contents](#table-of-contents)
   - [1. Accessibility by Design](#1-accessibility-by-design)
   - [2. Augmentation, Not Replacement](#2-augmentation-not-replacement)

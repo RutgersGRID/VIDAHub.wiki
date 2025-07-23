@@ -2,6 +2,19 @@
 
 This is an attempt to breaddown and better understand the ALLY Accessibility Report.
 
+The Ally Tool looks for a [large list of potential issues](https://help.blackboard.com/Ally/Ally_for_LMS/Administrator/Institution_Report/Accessibility_Checklist).
+
+It can review files in these formats:
+
+- PDF files
+- Microsoft® Word files
+- Microsoft® PowerPoint® files
+- OpenOffice/LibreOffice files
+- Uploaded HTML files
+- Image files (JPG, JPEG, GIF, PNG, BMP, TIFF)
+- WYSIWYG/VTBE content
+- YouTubeTM videos embedded in WYSIWYG/VTBE content
+
 ## Accessibility Review
 
 <img src="ally_content/image1.png" alt="main ally report screen" width="800px" />
@@ -21,22 +34,32 @@ The top part of the page shows the overall score and a breakdown of all the type
 Lower on the main page, issues are listed, sorted by frequency/amount of content with that issue (e.g., contrast issues, missing alt text, etc.).
 
 - Each row is a type of issue and how often that issue occurs in the canvas site. 
-- The list defaults to sorting by the most common issues.
-  <img src="ally_content/image2.png" alt="issue list" width="800px" />
-  <img src="ally_content/image3.png" alt="issue list page 2" width="800px" />
+- The list defaults to sorting bt issue severity and then most common issues, but you can click on column headers to change the sort.
+  <img src="ally_content/issue_list_with_severe.png" alt="issue list" width="800px" />
 
 - *Click on a row to go to a list of the content with that specific issue.*
 
-#### Reviewing an issue list
+#### Reviewing an issue category
 
 - After clicking on an issue category, you will be presented with a list of all the content that has that issue. Here is a list of images that are missing descriptions.
   <img src="ally_content/images_without_description.png" alt="A second example report" width="800px" />
 
-- *Click on an item to see additional details.*
+- *Clicking on an item/row will show you additional details about that piece of content.*
 
-#### Content Review
+#### Reviewing Low Scoring Content
 
-##### Content in a specific issue category
+Clicking the low scoring quick link at the top right of the main page of the report takes you to a list of the least accessibly content in the site.
+<img src="ally_content/image4.png" alt="low scoring list" width="800px" />
+
+- *Clicking on an item/row will show you additional details about that piece of content.*
+
+#### Reviewing Easiest-to-Fix Content
+
+<img src="ally_content/easiest-to-fix.png" alt="pdf view" width="800px" />
+
+- *Clicking on an item/row will show you additional details about that piece of content.*
+
+#### Content in a specific issue category
 
 - After clicking to view a specific piece of content, you'll be shown the content, its accessibility score, and the issue.
 <img src="ally_content/images_without_description_example.png" alt="A second example report" width="600px" />
@@ -46,7 +69,7 @@ Lower on the main page, issues are listed, sorted by frequency/amount of content
 <img src="ally_content/image5.png" alt="pdf view" width="800px" />
 ---
 
-###### Getting more information
+##### Getting more information
 
 Buttons lead to additional information about the issues for each piece of content. Here are examples from an untagged PDF.
 
@@ -75,11 +98,25 @@ Here is another example, for an infographic that's missing a description.
 
 ---
 
+##### Example Issues
+
+- Scanned but not OCRed
+<img src="ally_content/list_of_scanned_but_not_OCRed.png" alt="what is an image description" width="800px" />
+<img src="ally_content/example_of_bad_PDF.png" alt="A second example report" width="600px" />
+
+- Documents with contrast issues
+If there are more than one issue, there will be a navigation tool at the top of the screen. Clicking the "eye" icon will turn off the highlight of the issues.
+<img src="ally_content/bad_contrast_doc_list.png" alt="A second example report" width="600px" />
+<img src="ally_content/bad_contrast_example1.png" alt="A second example report" width="600px" />
+<img src="ally_content/bad_contrast_example2.png" alt="A second example report" width="600px" />
+- Links often show up as contrast issues.
+
+---
+
 ###### Missing Image Description button results
 
   <img src="ally_content/image12.png" alt="what is an image description" width="300px" />
   <img src="ally_content/image13.png" alt="why image descriptions are important" width="300px" />
-
 
 ###### How to write good image descriptions
 
@@ -94,28 +131,27 @@ Here is another example, for an infographic that's missing a description.
   <img src="ally_content/good_image_desc5.png" alt="writing a good desc 5" width="125px" />
 
 
-## Types of Information Provided
-- **Detailed Issue Descriptions**: Explanation of each issue and its impact on accessibility.
-- **Guidance for Fixes**: Steps or recommendations to resolve identified issues.
-- **Visual Indicators**: Use of icons or color codes to highlight problem areas.
 
-## Benefits of Using the Report
-- **Improved Accessibility**: How the report helps in creating inclusive content.
-- **Compliance with Standards**: Alignment with accessibility standards like WCAG.
-- **Enhanced User Experience**: Positive impact on users with disabilities.
 
-## How to Access the Report
-- Steps to generate and view the ALLY Accessibility Report.
-- Integration with platforms (e.g., LMS, CMS).
+<img src="ally_content/2nd_site_example.png" alt="A second example report" width="400px" />
+<img src="ally_content/scanned_but_not_OCRed.png" alt="A second example report" width="400px" />
 
-## Best Practices for Accessibility
-- Tips for addressing common issues highlighted in the report.
-- Resources for learning more about accessibility.
+The document is scanned but not OCRed	10	
+Major	The document has contrast issues	41	
+Major	The document contains images without a description	33	
+Major	The document does not have any headings	25	
+Major	The HTML content contains images without a description	13	
+Major	The HTML content contains text with insufficient contrast	13	
+Major	The document is untagged	8	
+Major	The image does not have a description	5	
+Major	The image has contrast issues	5	
+Major	The document has tables that don't have any headers	3	
 
-## Conclusion
-- Summary of the importance of the ALLY Accessibility Report.
-- Encouragement to use the report for creating accessible content.
 
-  <img src="ally_content/image4.png" alt="low scoring list" width="800px" />
-  <img src="ally_content/image19.png" alt="example pdf with issues" width="400px" />
-  <img src="ally_content/2nd_site_example.png" alt="A second example report" width="400px" />
+
+Severity
+
+Issue
+
+Content affected
+Severe	The 

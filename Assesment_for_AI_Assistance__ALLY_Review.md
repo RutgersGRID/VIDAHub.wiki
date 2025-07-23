@@ -1,5 +1,24 @@
 # ALLY Accessibility Report
 
+## Table of Contents
+
+- [ALLY Accessibility Report](#ally-accessibility-report)
+  - [Table of Contents](#table-of-contents)
+  - [Accessibility Review](#accessibility-review)
+    - [Report Overview](#report-overview)
+    - [Quick Links](#quick-links)
+    - [Issues List](#issues-list)
+      - [Reviewing an issue category](#reviewing-an-issue-category)
+      - [Reviewing Low Scoring Content](#reviewing-low-scoring-content)
+      - [Reviewing Easiest-to-Fix Content](#reviewing-easiest-to-fix-content)
+      - [Content in a specific issue category](#content-in-a-specific-issue-category)
+        - [Getting more information](#getting-more-information)
+        - [Example Issues](#example-issues)
+          - [Another example (with course name removed)](#another-example-with-course-name-removed)
+          - [Missing Image Description button results](#missing-image-description-button-results)
+          - [How to write good image descriptions](#how-to-write-good-image-descriptions)
+    - [Using AI to correct for accessibility issues](#using-ai-to-correct-for-accessibility-issues)
+
 This is an attempt to breaddown and better understand the ALLY Accessibility Report.
 
 The Ally Tool looks for a [large list of potential issues](https://help.blackboard.com/Ally/Ally_for_LMS/Administrator/Institution_Report/Accessibility_Checklist).
@@ -62,11 +81,15 @@ Clicking the low scoring quick link at the top right of the main page of the rep
 #### Content in a specific issue category
 
 - After clicking to view a specific piece of content, you'll be shown the content, its accessibility score, and the issue.
+- There will be buttons on the upper right that will give you additional information.
 <img src="ally_content/images_without_description_example.png" alt="A second example report" width="600px" />
 - In this example, the issue is images that are missing descriptions or alt tags.
 - In some cases, like this example, you may be able to fix the issue immediate, such as for missing descriptions for images. You can enter a description here to update this piece of content.
+- For easier fixes, like adding a description, you can enter the description right here.
+  - *Note*: It is suggested you read through the suggestions on how to write a good description before attempting to do so.
 - In other cases, such as PDFs or other documents with other problems, ALLY will attempt to explain the issue and why it's important, and offer suggestions on making improvements.
 <img src="ally_content/image5.png" alt="pdf view" width="800px" />
+
 ---
 
 ##### Getting more information
@@ -74,14 +97,12 @@ Clicking the low scoring quick link at the top right of the main page of the rep
 Buttons lead to additional information about the issues for each piece of content. Here are examples from an untagged PDF.
 
 - Click "What this means" to learn more.
-<img src="ally_content/image6.png" alt="tagged pdf definition" width="300px" />
-<img src="ally_content/image7.png" alt="explanation for why to use tagged pdfs" width="300px" />
+<img src="ally_content/image6.png" alt="tagged pdf definition" width="300px" /><img src="ally_content/image7.png" alt="explanation for why to use tagged pdfs" width="300px" />
 
 ---
 
 - Click "How to tag a PDF" to learn more about the content you're viewing. Below is the information provided for an untagged PDF.
-<img src="ally_content/image8.png" alt="how to tag a PDF - step 1" width="300px" />
-<img src="ally_content/image9.png" alt="how to tag a PDF - step 2" width="300px" />
+<img src="ally_content/image8.png" alt="how to tag a PDF - step 1" width="300px" /><img src="ally_content/image9.png" alt="how to tag a PDF - step 2" width="300px" />
 - *NOTE*: If you do not have the original version of the PDF (to edit) and you do not have a link to the original file, ALLY will tell you you cannot create a tagged PDF.
 <img src="ally_content/image10.png" alt="tagged pdf cannot be created" width="300px" />
 
@@ -89,12 +110,6 @@ Buttons lead to additional information about the issues for each piece of conten
 
 Here is another example, for an infographic that's missing a description.
   <img src="ally_content/image11.png" alt="inforgraphic accessibility score" width="300px" />
-
-- An explanation of the issue and information on how to write a good description are provided next to images missing descriptions (see bottom of page for images showing this)
-- For easier fixes, like adding a description, you can enter the description right here.
-  - *Note*: It is suggested you read through the suggestions on how to write a good description before attempting to do so.
-
-  - The same piece of content may show up in multiple lists. For example, an image may both be low in contrast and missing a description.
 
 ---
 
@@ -110,6 +125,11 @@ If there are more than one issue, there will be a navigation tool at the top of 
 <img src="ally_content/bad_contrast_example1.png" alt="A second example report" width="600px" />
 <img src="ally_content/bad_contrast_example2.png" alt="A second example report" width="600px" />
 - Links often show up as contrast issues.
+
+---
+
+###### Another example (with course name removed)
+<img src="ally_content/2nd_site_example.png" alt="A second example report" width="800px" />
 
 ---
 
@@ -130,28 +150,31 @@ If there are more than one issue, there will be a navigation tool at the top of 
   
   <img src="ally_content/good_image_desc5.png" alt="writing a good desc 5" width="125px" />
 
+---
 
 
+### Using AI to correct for accessibility issues
 
-<img src="ally_content/2nd_site_example.png" alt="A second example report" width="400px" />
-<img src="ally_content/scanned_but_not_OCRed.png" alt="A second example report" width="400px" />
+Each type of issue may require a unique solution. The tool to add image descriptions won't work for missing headers in a word document, for example.
 
-The document is scanned but not OCRed	10	
-Major	The document has contrast issues	41	
-Major	The document contains images without a description	33	
-Major	The document does not have any headings	25	
-Major	The HTML content contains images without a description	13	
-Major	The HTML content contains text with insufficient contrast	13	
-Major	The document is untagged	8	
-Major	The image does not have a description	5	
-Major	The image has contrast issues	5	
-Major	The document has tables that don't have any headers	3	
+Automation will require a delicate touch. For example, one of the easier things to fix is missing image descriptions, but step 3 in the ALLY provided "How to write a good description" shows why that's harder than just image recognition.
 
+Here's the text.
 
+> Keep it brief and context-specific
+> Consider the purpose of the image. Image descriptions can vastly differ depending on the context and meaning it tries to convey. Keep your descriptions concised and relevant.
+> <img src="ally_content/painting.png" alt="writing a good desc 3" width="625px" />
+>
+> **In history class**
+> A field covered with poppies. Poppies have become a symbol of remembrance for World War I.
+>
+> **In art class**
+> A painting by Van Gogh in Post-Impressionism using dramatic brush strokes. It shows a field with poppies in the foreground, trees on the background, and dark skies.
 
-Severity
+This means that if we were to build a tool, it would also need some context about the course. We still may be able to automate this to some degree, but we'll need to add a form of some sort that asks the site creator/site editor for context to apply and we'll need to carefully build a prompt that is contextually aware of the image.
 
-Issue
+Even with that additional context, other images might be far more complex to automate a description, like this instruction for loading a printer:
 
-Content affected
-Severe	The 
+<img src="ally_content/paper_open_feeder_guard_xp320_420.jpg" alt="loading a printer step 1" />
+
+The actual instruction here is "Flip the feeder guard forward." but if that's in the text and then we also have it in the alt text, it'll be read twice by screen readers.

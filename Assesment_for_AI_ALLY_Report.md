@@ -61,6 +61,7 @@ Lower on the main page, issues are listed, sorted by frequency/amount of content
 #### Reviewing an issue category
 
 - After clicking on an issue category, you will be presented with a list of all the content that has that issue. Here is a list of images that are missing descriptions.
+
   <img src="ally_content/images_without_description.png" alt="A second example report" width="800px" />
 
 - *Clicking on an item/row will show you additional details about that piece of content.*
@@ -68,6 +69,7 @@ Lower on the main page, issues are listed, sorted by frequency/amount of content
 #### Reviewing Low Scoring Content
 
 Clicking the low scoring quick link at the top right of the main page of the report takes you to a list of the least accessibly content in the site.
+
 <img src="ally_content/image4.png" alt="low scoring list" width="800px" />
 
 - *Clicking on an item/row will show you additional details about that piece of content.*
@@ -82,12 +84,15 @@ Clicking the low scoring quick link at the top right of the main page of the rep
 
 - After clicking to view a specific piece of content, you'll be shown the content, its accessibility score, and the issue.
 - There will be buttons on the upper right that will give you additional information.
+
 <img src="ally_content/images_without_description_example.png" alt="A second example report" width="600px" />
+
 - In this example, the issue is images that are missing descriptions or alt tags.
 - In some cases, like this example, you may be able to fix the issue immediate, such as for missing descriptions for images. You can enter a description here to update this piece of content.
 - For easier fixes, like adding a description, you can enter the description right here.
   - *Note*: It is suggested you read through the suggestions on how to write a good description before attempting to do so.
 - In other cases, such as PDFs or other documents with other problems, ALLY will attempt to explain the issue and why it's important, and offer suggestions on making improvements.
+
 <img src="ally_content/image5.png" alt="pdf view" width="800px" />
 
 ---
@@ -97,13 +102,17 @@ Clicking the low scoring quick link at the top right of the main page of the rep
 Buttons lead to additional information about the issues for each piece of content. Here are examples from an untagged PDF.
 
 - Click "What this means" to learn more.
+
 <img src="ally_content/image6.png" alt="tagged pdf definition" width="300px" /><img src="ally_content/image7.png" alt="explanation for why to use tagged pdfs" width="300px" />
 
 ---
 
 - Click "How to tag a PDF" to learn more about the content you're viewing. Below is the information provided for an untagged PDF.
+
 <img src="ally_content/image8.png" alt="how to tag a PDF - step 1" width="300px" /><img src="ally_content/image9.png" alt="how to tag a PDF - step 2" width="300px" />
+
 - *NOTE*: If you do not have the original version of the PDF (to edit) and you do not have a link to the original file, ALLY will tell you you cannot create a tagged PDF.
+
 <img src="ally_content/image10.png" alt="tagged pdf cannot be created" width="300px" />
 
 ---
@@ -120,10 +129,15 @@ Here is another example, for an infographic that's missing a description.
 <img src="ally_content/example_of_bad_PDF.png" alt="A second example report" width="600px" />
 
 - Documents with contrast issues
+
 If there are more than one issue, there will be a navigation tool at the top of the screen. Clicking the "eye" icon will turn off the highlight of the issues.
+
 <img src="ally_content/bad_contrast_doc_list.png" alt="A second example report" width="600px" />
+
 <img src="ally_content/bad_contrast_example1.png" alt="A second example report" width="600px" />
+
 <img src="ally_content/bad_contrast_example2.png" alt="A second example report" width="600px" />
+
 - Links often show up as contrast issues.
 
 ---
@@ -151,7 +165,6 @@ If there are more than one issue, there will be a navigation tool at the top of 
   <img src="ally_content/good_image_desc5.png" alt="writing a good desc 5" width="125px" />
 
 ---
-
 
 ### Using AI to correct for accessibility issues
 

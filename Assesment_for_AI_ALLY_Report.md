@@ -18,6 +18,7 @@
           - [Missing Image Description button results](#missing-image-description-button-results)
           - [How to write good image descriptions](#how-to-write-good-image-descriptions)
     - [Using AI to correct for accessibility issues](#using-ai-to-correct-for-accessibility-issues)
+      - [Creating (Good) Image Descriptions with AI](#creating-good-image-descriptions-with-ai)
 
 This is an attempt to breaddown and better understand the ALLY Accessibility Report.
 
@@ -118,6 +119,7 @@ Buttons lead to additional information about the issues for each piece of conten
 ---
 
 Here is another example, for an infographic that's missing a description.
+
   <img src="ally_content/image11.png" alt="inforgraphic accessibility score" width="300px" />
 
 ---
@@ -170,6 +172,8 @@ If there are more than one issue, there will be a navigation tool at the top of 
 
 Each type of issue may require a unique solution. The tool to add image descriptions won't work for missing headers in a word document, for example.
 
+#### Creating (Good) Image Descriptions with AI
+
 Automation will require a delicate touch. For example, one of the easier things to fix is missing image descriptions, but step 3 in the ALLY provided "How to write a good description" shows why that's harder than just image recognition.
 
 Here's the text.
@@ -185,6 +189,8 @@ Here's the text.
 > A painting by Van Gogh in Post-Impressionism using dramatic brush strokes. It shows a field with poppies in the foreground, trees on the background, and dark skies.
 
 This means that if we were to build a tool, it would also need some context about the course. We still may be able to automate this to some degree, but we'll need to add a form of some sort that asks the site creator/site editor for context to apply and we'll need to carefully build a prompt that is contextually aware of the image.
+
+---
 
 Even with that additional context, other images might be far more complex to automate a description, like this instruction for loading a printer:
 

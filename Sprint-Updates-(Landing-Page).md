@@ -5,7 +5,7 @@
 
 ## Current Status
 **Current Phase:** Phase 1 - Infrastructure & Process Development  
-**Current Sprint:** Sprint 6 (June 16-27, 2025)  
+**Current Sprint:** Sprint 8 (July 14-24, 2025)  
 **Overall Project Progress:** 45%  
 
 [View Latest Sprint Update →](https://github.com/RutgersGRID/VIDAHub/wiki/Sprint-7%E2%80%908-Updates)

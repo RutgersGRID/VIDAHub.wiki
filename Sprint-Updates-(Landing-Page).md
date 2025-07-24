@@ -8,7 +8,7 @@
 **Current Sprint:** Sprint 6 (June 16-27, 2025)  
 **Overall Project Progress:** 45%  
 
-[View Latest Sprint Update →](Sprint-5-6-Combined-Update)
+[View Latest Sprint Update →](https://github.com/RutgersGRID/VIDAHub/wiki/Sprint-7%E2%80%908-Updates)
 
 ## Project Phases Overview
 

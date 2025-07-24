@@ -8,11 +8,11 @@ As we conclude Sprints 7 and 8, our primary focus has been on the final steps to
 
 Team contributions this sprint were significant and aligned with our core objectives:
 
-    Maka is continuing development on the 'learning objective agent,' the highest priority application for VIDA. Her work continues to evolve based on insightful feedback from Dena, ensuring the final product meets its strategic goal of engaging with Instructional Designers (IDs).
+Maka is continuing development on the 'learning objective agent,' the highest priority application for VIDA. Her work continues to evolve based on insightful feedback from Dena, ensuring the final product meets its strategic goal of engaging with Instructional Designers (IDs).
 
-    Eric is making steady progress in familiarizing himself with the VIDA development process. His integration into the team workflow is expanding our overall resource capacity for application development.
+Eric is making steady progress in familiarizing himself with the VIDA development process. His integration into the team workflow is expanding our overall resource capacity for application development.
 
-    Kenny continues to maintain and share the project's status with the team. A priority for him is mirroring our GitHub repository with Monday.com to help automate status reporting and maintain a single source of truth. Kenny is also leading the vision and design for the future landing pages of vidahub.io.
+Kenny continues to maintain and share the project's status with the team. A priority for him is mirroring our GitHub repository with Monday.com to help automate status reporting and maintain a single source of truth. Kenny is also leading the vision and design for the future landing pages of vidahub.io.
 
 In an effort to improve our internal processes, we have successfully implemented a weekly Show and Tell meeting at the end of each sprint. This new forum has already proven beneficial for our review process, allowing the team to collaborate more effectively on features and celebrate progress.
 

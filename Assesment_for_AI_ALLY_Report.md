@@ -198,5 +198,3 @@ Even with that additional context, other images might be far more complex to aut
 
 The actual instruction here is "Flip the feeder guard forward." but if that's in the text and then we also have it in the alt text, it'll be read twice by screen readers.
 
-<img src="ally_content/example_wiki_image.png" alt="loading a printer step 1" />
-
